@@ -99,3 +99,7 @@ distanthorizons
 # Bundled inside aeronautics_bundled (jar-in-jar)
 simulated
 aeronautics
+# Economy (M2)
+kubejs
+rhino
+morejs

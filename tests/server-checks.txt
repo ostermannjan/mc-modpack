@@ -13,3 +13,5 @@ locate structure nova_structures:tavern_oak => The nearest
 @file config/openpartiesandclaims-server.toml => "claims.forceload.offlineForceload"
 @file config/DistantHorizons.toml => enableAutoUpdater = false
 @file config/friendsandfoes.json => "generateIceologerCabinStructure": false
+modpack ping => pong
+@file kubejs/config/web_server.json => "enabled": false

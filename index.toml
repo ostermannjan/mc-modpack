@@ -21,6 +21,18 @@ file = "config/openpartiesandclaims-server.toml"
 hash = "7de0593fe9a4340c63dd6dc14515f7fc3e85c95b9644cc353f88dac40fa32955"
 
 [[files]]
+file = "kubejs/config/web_server.json"
+hash = "bafa949b91f6db0d3cf3c4ed986f61bbc9d682bfb949926971396c07b47a8cd2"
+
+[[files]]
+file = "kubejs/server_scripts/dev_commands.js"
+hash = "be95d65a814a06ba398aeec10e7aa3926f7d751463bbc4362b8d4b3699db8760"
+
+[[files]]
+file = "kubejs/startup_scripts/modpack_lib.js"
+hash = "612f6256ba5a1f4929cd5d41bdb516157e8af8c12f0788c11a8a7df8ca01e5f1"
+
+[[files]]
 file = "mods/amendments.pw.toml"
 hash = "f07d8242b916990eb13228792d6aa7c2559b9661c754eb2a518a79864ccac503"
 metafile = true
@@ -43,6 +55,11 @@ metafile = true
 [[files]]
 file = "mods/azimuth-api.pw.toml"
 hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
 
 [[files]]
@@ -326,6 +343,11 @@ hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
+file = "mods/kubejs.pw.toml"
+hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
@@ -371,6 +393,11 @@ hash = "f1bfac09f701fe8ac07b10bfc3c811e951611c770cd62b4d8b60eb4ead939ef6"
 metafile = true
 
 [[files]]
+file = "mods/morejs.pw.toml"
+hash = "f53cc593da93578483624241ca1390829588bc5881a9d31ac512b74b0eb2f86b"
+metafile = true
+
+[[files]]
 file = "mods/my-nethers-delight.pw.toml"
 hash = "cf98a93ea429786de97d9d7b70c72468909e0b9d1799def65b7c29c419c8d362"
 metafile = true
@@ -408,6 +435,11 @@ metafile = true
 [[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
 
 [[files]]
