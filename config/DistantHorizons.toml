@@ -1,0 +1,4 @@
+# Only the keys the pack overrides; Distant Horizons fills in its own defaults (e.g. thread count per machine).
+[client.advanced.graphics.quality]
+	verticalQuality = "LOW"
+	lodChunkRenderDistanceRadius = 128

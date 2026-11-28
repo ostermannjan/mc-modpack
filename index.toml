@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "06790a3fb59423d32b6844fe901f73a66f69db65fbdb31385fcb97ad5d0546b2"
+
+[[files]]
 file = "config/friendsandfoes.json"
 hash = "dff27429643db4ce5d40614807c3ce9a1503ff9ce01592c51c3759aa966c2fc4"
 
@@ -413,7 +417,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "7a4a1168bd7c0ccb003a9612d9f119c6b9b4a8093bed048ff9c05e7d11651336"
+hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
 metafile = true
 
 [[files]]
