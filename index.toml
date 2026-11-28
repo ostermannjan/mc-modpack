@@ -21,6 +21,26 @@ file = "config/openpartiesandclaims-server.toml"
 hash = "7de0593fe9a4340c63dd6dc14515f7fc3e85c95b9644cc353f88dac40fa32955"
 
 [[files]]
+file = "kubejs/assets/kubejs/lang/de_de.json"
+hash = "e566b07007b18e869da2d6801d9587ac26fdce6833d3595d2177394a0137d2a2"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "df398b90ed52e761c54d2604dc543f53cdee53cd954d08ff52baf3a6f9d27563"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/engineer_workbench.png"
+hash = "462db89336100c103875b3383a8baf3f00e4e860e858daf04cc8b8f82cc86920"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/entity/villager/profession/engineer.png"
+hash = "e2d46c63e87d6038a2555a51a0165a4ecb921fff36d6d1da0cca09e1f5773b59"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/entity/zombie_villager/profession/engineer.png"
+hash = "e2d46c63e87d6038a2555a51a0165a4ecb921fff36d6d1da0cca09e1f5773b59"
+
+[[files]]
 file = "kubejs/config/web_server.json"
 hash = "bafa949b91f6db0d3cf3c4ed986f61bbc9d682bfb949926971396c07b47a8cd2"
 
@@ -39,6 +59,14 @@ hash = "670b896dac7e00f2af57c9205b3b1ab90fa43ca4d3400700b510b374b9ec9e80"
 [[files]]
 file = "kubejs/server_scripts/villagers/breeding.js"
 hash = "0b56150a5ce3a4216f92baa1c2e23fe278c153a351583b8a04c1852c955aed40"
+
+[[files]]
+file = "kubejs/server_scripts/villagers/engineer_trades.js"
+hash = "87a0452f10326e86506f5056b8ddda73ce7ca36726758a4001c73ddd05e28bf0"
+
+[[files]]
+file = "kubejs/startup_scripts/engineer.js"
+hash = "7371a4882a618721bf7788c91de4a214166ba3bf42fc939128a2efa2012e8c52"
 
 [[files]]
 file = "kubejs/startup_scripts/modpack_lib.js"

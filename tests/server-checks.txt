@@ -47,3 +47,6 @@ execute if entity @e[type=minecraft:villager,x=25,y=302,z=25,distance=..9] => co
 summon minecraft:zombie_villager 40 301 40 {NoAI:1b,ConversionTime:40,Tags:["t_cure"],active_effects:[{id:"minecraft:fire_resistance",duration:4000}]} => Summoned
 tick sprint 200 => Sprint completed @120
 execute if entity @e[type=minecraft:villager,x=40,y=301,z=40,distance=..3] => Test passed
+summon minecraft:villager 14 300 0 {NoAI:1b,Tags:["t_eng"],VillagerData:{profession:"kubejs:engineer",level:1,type:"minecraft:plains"}} => Summoned
+modpack offers @e[tag=t_eng,limit=1] => emerald: 0 coin: 1 all-coins
+setblock 14 299 4 kubejs:engineer_workbench => Changed the block
