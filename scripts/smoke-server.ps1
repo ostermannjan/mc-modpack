@@ -143,9 +143,19 @@ try {
     foreach ($f in $modFailures) { Report $false $f }
     if ($modFailures.Count -eq 0) { Report $true "mod set ($($installed.Count) mod ids installed)" }
 
+    $clientOnly = @(Test-ModSet $installed $null (Join-Path $repo 'tests/client-only-mods.txt'))
+    foreach ($f in $clientOnly) { Report $false "client-only check: $f" }
+    if ($clientOnly.Count -eq 0) { Report $true 'no client-only mods on the server' }
+
     if ($KeepRunning -and -not $server.HasExited) {
-        Write-Host "Server running (KeepRunning). Waiting for it to exit..."
-        $server.WaitForExit()
+        # Create .run/stop (e.g. from smoke-client.ps1) to shut the server down cleanly.
+        $stopFile = Join-Path $run 'stop'
+        Remove-Item $stopFile -ErrorAction SilentlyContinue
+        Write-Host "Server running (KeepRunning). Create .run/stop to shut it down."
+        while (-not $server.HasExited) {
+            if (Test-Path $stopFile) { Remove-Item $stopFile; $stdin.WriteLine('stop') }
+            Start-Sleep -Seconds 1
+        }
     } elseif (-not $server.HasExited) {
         $stdin.WriteLine('stop')
         if (-not $server.WaitForExit(120000)) { $server.Kill() }

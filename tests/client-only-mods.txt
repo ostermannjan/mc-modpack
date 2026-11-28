@@ -1,0 +1,8 @@
+# Client-only mods: must never be installed on the server
+sodium
+iris
+xaerominimap
+xaeroworldmap
+immediatelyfast
+fusion
+sablexaeromaps

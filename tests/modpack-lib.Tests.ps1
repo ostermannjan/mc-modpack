@@ -38,6 +38,12 @@ modId = 'zap'
     $fails = @(Test-ModSet @('foo') $null $null)
     if ($fails.Count -ne 0) { throw "Test-ModSet with null files should pass, got: $fails" }
 
+    # Client-only check: a listed mod present on the server must be reported.
+    $listFile = Join-Path $dir 'client-only.txt'
+    Set-Content $listFile "# comment`nfoo" -Encoding ascii
+    $fails = @(Test-ModSet @('foo', 'qux') $null $listFile)
+    if (($fails -join ';') -ne 'forbidden mod foo') { throw "Test-ModSet forbidden check returned '$($fails -join ';')'" }
+
     Write-Host 'PASS: modpack-lib self-check'
 } finally {
     Remove-Item $dir -Recurse -Force
