@@ -1,2 +1,9 @@
 # <console command> => <expected substring>   or   @file <path relative to .run/server> => <expected substring>
 locate structure #minecraft:village => The nearest
+locate structure betterdungeons:skeleton_dungeon => The nearest
+locate structure #bettermineshafts:better_mineshafts => The nearest
+locate structure betterstrongholds:stronghold => The nearest
+locate biome terralith:volcanic_peaks => The nearest
+locate structure #ctov:village => The nearest
+locate structure #towns_and_towers:town => The nearest
+locate structure nova_structures:tavern_oak => The nearest

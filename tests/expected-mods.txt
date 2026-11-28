@@ -5,3 +5,20 @@ aeronautics_bundled
 sable
 trading_floor
 railways
+# World generation
+tectonic
+terralith
+lithostitched
+ctov
+t_and_t
+yungsapi
+mr_dungeons_andtaverns
+betterdungeons
+bettermineshafts
+betterstrongholds
+betterdeserttemples
+betterjungletemples
+betteroceanmonuments
+betterwitchhuts
+betterfortresses
+betterendisland

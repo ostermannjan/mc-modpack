@@ -17,12 +17,23 @@ type = "required"
 [[dependencies.foo]]
 modId='baz'
 '@
-    $zip = [System.IO.Compression.ZipFile]::Open((Join-Path $dir 'foo.jar'), 'Create')
-    $writer = New-Object System.IO.StreamWriter($zip.CreateEntry('META-INF/neoforge.mods.toml').Open())
-    $writer.Write($toml); $writer.Dispose(); $zip.Dispose()
+    # Second fake jar uses the inline-array form (as Dungeons and Taverns does).
+    $inline = @'
+modLoader = 'javafml'
+mods = [
+	{ modId = 'qux', version = '1' },
+]
+[[dependencies.qux]]
+modId = 'zap'
+'@
+    foreach ($jar in @(@('foo.jar', $toml), @('qux.jar', $inline))) {
+        $zip = [System.IO.Compression.ZipFile]::Open((Join-Path $dir $jar[0]), 'Create')
+        $writer = New-Object System.IO.StreamWriter($zip.CreateEntry('META-INF/neoforge.mods.toml').Open())
+        $writer.Write($jar[1]); $writer.Dispose(); $zip.Dispose()
+    }
 
-    $ids = @(Get-ModIds $dir)
-    if ($ids.Count -ne 1 -or $ids[0] -ne 'foo') { throw "Get-ModIds returned '$($ids -join ',')', expected 'foo' only" }
+    $ids = (@(Get-ModIds $dir) | Sort-Object) -join ','
+    if ($ids -ne 'foo,qux') { throw "Get-ModIds returned '$ids', expected 'foo,qux'" }
 
     $fails = @(Test-ModSet @('foo') $null $null)
     if ($fails.Count -ne 0) { throw "Test-ModSet with null files should pass, got: $fails" }

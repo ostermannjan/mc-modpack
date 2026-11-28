@@ -16,13 +16,19 @@ function Get-ModIds([string]$ModsDir) {
             if (-not $entry) { continue }
             $reader = New-Object System.IO.StreamReader($entry.Open())
             try { $toml = $reader.ReadToEnd() } finally { $reader.Dispose() }
-            # Only modId keys inside [[mods]] tables; dependency tables reference other mods.
-            $inMods = $false
+            # Only modIds of the mods themselves: [[mods]] tables or an inline `mods = [ {...} ]`
+            # array. Dependency tables also contain modId keys, but reference other mods.
+            $inMods = $false; $inArray = $false
             foreach ($line in $toml -split "`r?`n") {
                 $t = $line.Trim()
-                if ($t.StartsWith('[')) { $inMods = $t -match '^\[\[\s*mods\s*\]\]'; continue }
-                $m = [regex]::Match($t, '^modId\s*=\s*["'']([^"'']+)["'']')
-                if ($inMods -and $m.Success) { [void]$ids.Add($m.Groups[1].Value.ToLowerInvariant()) }
+                if (-not $inArray -and $t.StartsWith('[')) { $inMods = $t -match '^\[\[\s*mods\s*\]\]'; continue }
+                if ($t -match '^mods\s*=\s*\[') { $inArray = $true }
+                if ($inMods -or $inArray) {
+                    foreach ($m in [regex]::Matches($t, 'modId\s*=\s*["'']([^"'']+)["'']')) {
+                        [void]$ids.Add($m.Groups[1].Value.ToLowerInvariant())
+                    }
+                }
+                if ($inArray -and $t -match '\]\s*$' -and $t -notmatch '^mods\s*=\s*\[\s*$') { $inArray = $false }
             }
         } finally { $zip.Dispose() }
     }
