@@ -100,3 +100,7 @@ Known harmless log noise: optional-compat loot tables/recipes for absent mods (C
 | Naturalist | mr `naturalist` | both | 47 real animals. Lions, alligators, hippos removed in `config/naturalist-server.toml`. | approved |
 | Friends&Foes (+ Resourceful Lib) | mr `friends-and-foes-forge` | both | Mob-vote mobs. Beekeeper profession, Iceologer, Illusioner, Mauler, Wildfire and glare griefing off in `config/friendsandfoes.json`. | approved |
 | Regions Unexplored | mr `regions-unexplored` | both | Extra biomes mixing with Terralith | dropped: owner declined |
+| Croptopia (+ EpheroLib) | cf `croptopia` | both | ~60 crops, hundreds of recipes (some crops overlap ExtraDelight; tags unify most recipes) | approved |
+| Croptopia Delight | mr `croptopia-delight` | both | Bridges Croptopia into Farmer's Delight, so the Create kitchen can use it | approved |
+
+> CurseForge note: packwiz's CurseForge calls fail over HTTP/2 from the dev machine (connection reset). Run packwiz with `GODEBUG=http2client=0` for `cf add` / `update`.

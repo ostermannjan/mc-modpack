@@ -1,0 +1,13 @@
+name = "Croptopia Delight"
+filename = "croptopiadelight-1.3.3.1-neoforge-fabric-1.21-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z2Ihxkgp/versions/kninXPqA/croptopiadelight-1.3.3.1-neoforge-fabric-1.21-1.21.1.jar"
+hash-format = "sha512"
+hash = "485e74b21c36134653165957bb4e40f9b244ad653a76fa049f8e299765cb06abe8309ede154d23d7485b6a6a3374176c0a1f526381ca4b3d449ac68c18ab1c1f"
+
+[update]
+[update.modrinth]
+mod-id = "z2Ihxkgp"
+version = "kninXPqA"
