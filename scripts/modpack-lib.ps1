@@ -16,8 +16,13 @@ function Get-ModIds([string]$ModsDir) {
             if (-not $entry) { continue }
             $reader = New-Object System.IO.StreamReader($entry.Open())
             try { $toml = $reader.ReadToEnd() } finally { $reader.Dispose() }
-            foreach ($m in [regex]::Matches($toml, 'modId\s*=\s*["'']([^"'']+)["'']')) {
-                [void]$ids.Add($m.Groups[1].Value.ToLowerInvariant())
+            # Only modId keys inside [[mods]] tables; dependency tables reference other mods.
+            $inMods = $false
+            foreach ($line in $toml -split "`r?`n") {
+                $t = $line.Trim()
+                if ($t.StartsWith('[')) { $inMods = $t -match '^\[\[\s*mods\s*\]\]'; continue }
+                $m = [regex]::Match($t, '^modId\s*=\s*["'']([^"'']+)["'']')
+                if ($inMods -and $m.Success) { [void]$ids.Add($m.Groups[1].Value.ToLowerInvariant()) }
             }
         } finally { $zip.Dispose() }
     }

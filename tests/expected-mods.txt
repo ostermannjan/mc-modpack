@@ -1,1 +1,7 @@
 create
+numismatics
+# Create Aeronautics ships Simulated + Offroad as jar-in-jar inside aeronautics_bundled
+aeronautics_bundled
+sable
+trading_floor
+railways
