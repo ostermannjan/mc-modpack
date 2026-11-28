@@ -22,3 +22,5 @@ betteroceanmonuments
 betterwitchhuts
 betterfortresses
 betterendisland
+# Multiplayer
+openpartiesandclaims

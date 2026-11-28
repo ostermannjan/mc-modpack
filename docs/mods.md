@@ -24,3 +24,10 @@ Single source of truth for what is in the pack and why. Status: `fixed` (spec-ma
 | Towns and Towers (+ Cristel Lib) | mr `towns-and-towers` | both | More village and outpost variants | fixed |
 | YUNG's API + Better Dungeons, Mineshafts, Strongholds, Desert Temples, Jungle Temples, Ocean Monuments, Witch Huts, Nether Fortresses, End Island | mr `yungs-*` | both | Atmospheric overhauls of vanilla structures | fixed |
 | Dungeons and Taverns | mr `dungeons-and-taverns` | both | New dungeons, taverns, ruins. Logs a few harmless errors for absent optional mods (Wares loot tables, advancements). | fixed |
+
+## Multiplayer
+
+| Mod | Source | Side | Why | Status |
+|---|---|---|---|---|
+| Open Parties and Claims | mr `open-parties-and-claims` | both (client optional) | Land claims, parties, forceloading with per-player limits (250 claims, 16 forceloads); claims show on Xaero's maps | fixed |
+| FTB Library / Teams / Chunks | cf (CurseForge only) | both | Planned default for claims; replaced by Open Parties and Claims because packwiz cannot reach the CurseForge API from the dev machine. FTB Teams returns with FTB Quests in M3. | dropped: CurseForge API unreachable for packwiz; OPAC covers claims |

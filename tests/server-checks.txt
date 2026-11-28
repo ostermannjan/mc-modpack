@@ -7,3 +7,4 @@ locate biome terralith:volcanic_peaks => The nearest
 locate structure #ctov:village => The nearest
 locate structure #towns_and_towers:town => The nearest
 locate structure nova_structures:tavern_oak => The nearest
+@file config/openpartiesandclaims-server.toml => maxPlayerClaimForceloads = 16
