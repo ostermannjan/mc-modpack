@@ -26,11 +26,15 @@ hash = "bafa949b91f6db0d3cf3c4ed986f61bbc9d682bfb949926971396c07b47a8cd2"
 
 [[files]]
 file = "kubejs/server_scripts/dev_commands.js"
-hash = "be95d65a814a06ba398aeec10e7aa3926f7d751463bbc4362b8d4b3699db8760"
+hash = "3173036b98bc23e822e3023179b538f55058941ec30a7d139fd556559eefe9ab"
+
+[[files]]
+file = "kubejs/server_scripts/economy/offers.js"
+hash = "670b896dac7e00f2af57c9205b3b1ab90fa43ca4d3400700b510b374b9ec9e80"
 
 [[files]]
 file = "kubejs/startup_scripts/modpack_lib.js"
-hash = "612f6256ba5a1f4929cd5d41bdb516157e8af8c12f0788c11a8a7df8ca01e5f1"
+hash = "ce2b29b5753105927235d59722dc5ae46ce1bb727bfc928751af555097a39194"
 
 [[files]]
 file = "mods/amendments.pw.toml"

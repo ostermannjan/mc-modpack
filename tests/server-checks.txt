@@ -15,3 +15,18 @@ locate structure nova_structures:tavern_oak => The nearest
 @file config/friendsandfoes.json => "generateIceologerCabinStructure": false
 modpack ping => pong
 @file kubejs/config/web_server.json => "enabled": false
+modpack price minecraft:plains minecraft:wheat buy 1 => price: 1 numismatics:bevel
+modpack price minecraft:desert minecraft:bread buy 1 => price: 12 numismatics:spur
+modpack price minecraft:desert minecraft:sand sell 1 => price: 6 numismatics:spur
+modpack price minecraft:plains minecraft:stone buy 64 => price: 1 numismatics:crown
+modpack price minecraft:desert minecraft:bread buy 100 => price: 19 numismatics:cog
+modpack price minecraft:plains minecraft:stone sell 0 => price: 1 numismatics:spur
+forceload add -32 -32 32 32 => to be force loaded
+summon minecraft:villager 0 300 0 {NoAI:1b,Tags:["t_farmer"],VillagerData:{profession:"minecraft:farmer",level:1,type:"minecraft:plains"}} => Summoned
+modpack offers @e[tag=t_farmer,limit=1] => all-coins
+summon minecraft:wandering_trader 4 300 0 {NoAI:1b,Tags:["t_wanderer"]} => Summoned
+modpack offers @e[tag=t_wanderer,limit=1] => all-coins
+summon supplementaries:red_merchant 8 300 0 {NoAI:1b,Tags:["t_red"]} => Summoned
+modpack offers @e[tag=t_red,limit=1] => all-coins
+summon minecraft:villager 12 300 0 {NoAI:1b,Tags:["t_control"],VillagerData:{profession:"minecraft:farmer",level:1,type:"minecraft:plains"},Offers:{Recipes:[{buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:bread",count:1},maxUses:12}]}} => Summoned
+modpack offers @e[tag=t_control,limit=1] => has-non-coin
