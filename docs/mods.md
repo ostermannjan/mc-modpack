@@ -104,3 +104,13 @@ Known harmless log noise: optional-compat loot tables/recipes for absent mods (C
 | Croptopia Delight | mr `croptopia-delight` | both | Bridges Croptopia into Farmer's Delight, so the Create kitchen can use it | approved |
 
 > CurseForge note: packwiz's CurseForge calls fail over HTTP/2 from the dev machine (connection reset). Run packwiz with `GODEBUG=http2client=0` for `cf add` / `update`.
+
+## Graphics and view distance
+
+| Mod | Source | Side | Why | Status |
+|---|---|---|---|---|
+| Sodium 0.8.13 (pinned) | mr `sodium` | client | Rendering performance; required by Iris. 0.8.14-beta crashes with Veil (inside Sable): keep pinned until Sable updates. | fixed |
+| Iris | mr `iris` | client | Shader loader | fixed |
+| Iris & Oculus Flywheel Compat | mr `iris-flw-compat` | client | Create/Aeronautics rendering with shaders | fixed |
+| Distant Horizons 3.3 | mr `distanthorizons` | both | LOD terrain far beyond render distance; server generates and shares LODs | fixed |
+| Complementary Reimagined + Unbound | mr shader packs | client | Two DH-compatible shader packs, shaders off by default | fixed |
