@@ -1,0 +1,2 @@
+# <console command> => <expected substring>   or   @file <path relative to .run/server> => <expected substring>
+locate structure #minecraft:village => The nearest

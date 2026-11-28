@@ -1,0 +1,9 @@
+# Forbidden by spec non-goals/anti-goals: fast travel, other ship physics, villager pickup/personality, non-Create storage networks
+waystones
+easy_villagers
+mca
+valkyrienskies
+vs_eureka
+create_jetpack
+ae2
+refinedstorage
