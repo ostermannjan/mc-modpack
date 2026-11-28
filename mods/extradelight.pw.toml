@@ -1,0 +1,13 @@
+name = "ExtraDelight"
+filename = "extradelight-2.7.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yRrY3XII/versions/QQ4o8Xu6/extradelight-2.7.2.jar"
+hash-format = "sha512"
+hash = "89a94d5eed30a1c16b22f50ca195af2cbd7735ddb785679d5b65efbe1789673432d03a094234b790975cb2a2d80a31db90f034c65b57f52b50eba74d4f109bed"
+
+[update]
+[update.modrinth]
+mod-id = "yRrY3XII"
+version = "QQ4o8Xu6"

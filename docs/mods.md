@@ -76,3 +76,27 @@ Rejected in research: Create: New Age / Power Grid / TFMG / Create Nuclear (over
 Pulled in as dependencies: Create: Dragons Plus, Create: Deployer API, Kotlin for Forge, Azimuth API, Strut Your Stuff, MezzConfig, DragonLib (added by hand: Railways Navigator 0.10.1 requires DragonLib >= 3.0.28 but does not declare it).
 
 Known harmless log noise: optional-compat loot tables/recipes for absent mods (Create Encased slicers, Create Deco placard, Factory Logistics chemical gauge/barrel packager), Sable physics tags for copycat catwalks, Struts client mixin skipped on the server. Track Map runs an HTTP server; the port must be opened on the host in M4.
+
+## Deco, food, nature, animals (owner-approved 2026-11-28, batch 2)
+
+| Mod | Source | Side | Why | Status |
+|---|---|---|---|---|
+| Supplementaries + Amendments (+ Moonlight) | mr `supplementaries`, `amendments` | both | Vanilla-style deco/utility blocks. Adds villager trades and a Red Merchant: re-price or disable in M2. | approved |
+| Another Furniture | mr `another-furniture` | both | Chairs, tables, shelves, curtains | approved |
+| Macaw's Roofs, Windows, Bridges, Paths and Pavings, Stairs | mr `macaws-*` | both | Roofs, windows, bridges, paths, railings | approved |
+| Rechiseled + Rechiseled: Create (+ SuperMartijn642 libs, Fusion) | mr `rechiseled`, `rechiseled-create` | both (Fusion client) | Chiseled variants, Mechanical Chisel | approved |
+| Every Compat | mr `every-compat` | both | Deco blocks for every wood type; limit modules if startup gets slow | approved |
+| Create: Design n' Decor | mr `create-design-n-decor` | both | More factory deco | approved |
+| ExtraDelight | mr `extradelight` | both | Oven, juicer, chiller, new crops; automated by Central Kitchen | approved |
+| Brewin' and Chewin' | mr `brewin-and-chewin` | both | Kegs, drinks, cheese | approved |
+| Ocean's Delight, My Nether's Delight, Ender's Delight | mr `oceans-delight`, `my-nethers-delight`, `enders-delight` | both | Ocean, Nether and End dishes | approved |
+| Create: Garnished | mr `create-garnished` | both | Nut trees, Create food chains (worldgen) | approved |
+| Create: Winery | mr `create-winery` | both | Grapes, automatable wine cellar (worldgen) | approved |
+| Create Confectionery, Create Cafe, Create: Bitterballen | mr `create-confectionery`, `create-cafe`, `create-bitterballen` | both | Sweets, coffee/tea, snacks via Create | approved |
+| Twigs | mr `twigs` | both | Ground cover, pebbles, shells (worldgen) | approved |
+| Wilder Flowers | mr `wilder-flowers` | both | Wildflowers, clover (vanilla biome tags only; Terralith tag datapack later) | approved |
+| Ecologics | mr `ecologics` | both | Palms, maple, walnut; penguins, squirrels. Adds wandering-trader trades: handle in M2. | approved |
+| Critters and Companions (+ GeckoLib, Architectury, YACL) | mr `critters-and-companions` | both | Peaceful critters, many tameable | approved |
+| Naturalist | mr `naturalist` | both | 47 real animals. Lions, alligators, hippos removed in `config/naturalist-server.toml`. | approved |
+| Friends&Foes (+ Resourceful Lib) | mr `friends-and-foes-forge` | both | Mob-vote mobs. Beekeeper profession, Iceologer, Illusioner, Mauler, Wildfire and glare griefing off in `config/friendsandfoes.json`. | approved |
+| Regions Unexplored | mr `regions-unexplored` | both | Extra biomes mixing with Terralith | dropped: owner declined |
