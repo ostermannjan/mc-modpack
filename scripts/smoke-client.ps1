@@ -10,6 +10,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 $repo = Split-Path -Parent $PSScriptRoot
+. (Join-Path $PSScriptRoot 'modpack-lib.ps1')
 $run = Join-Path $repo '.run'
 $serverLog = Join-Path $run 'server-smoke.log'
 $packUrl = 'http://localhost:8080/pack.toml'
@@ -83,7 +84,10 @@ while ((Get-Date) -lt $deadline) {
         $after = @(Get-Content $serverLog | Select-Object -Skip $logStart)
         if ($after -match 'lost connection') { Fail "client joined but disconnected: $(($after -match 'lost connection') | Select-Object -Last 1)" }
         if (@(Get-ChildItem $crashDir -ErrorAction SilentlyContinue).Count -gt $crashesBefore) { Fail "client joined but crashed (see $crashDir)" }
-        Write-Host 'PASS: client joined the smoke server and stayed connected for 30 s'; exit 0
+        Write-Host 'PASS: client joined the smoke server and stayed connected for 30 s'
+        $serverOnly = @(Test-ModSet (Get-ModIds (Join-Path $mcDir 'mods')) $null (Join-Path $repo 'tests/server-only-mods.txt'))
+        foreach ($f in $serverOnly) { Fail "server-only check: $f installed on the client" }
+        Write-Host 'PASS: no server-only mods on the client'; exit 0
     }
     if (@(Get-ChildItem $crashDir -ErrorAction SilentlyContinue).Count -gt $crashesBefore) { Fail "client crashed (see $crashDir)" }
     if ($newLines -match 'lost connection') { Fail "client was disconnected: $(($newLines -match 'lost connection') | Select-Object -Last 1)" }

@@ -152,7 +152,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-track-map-unofficial-fork.pw.toml"
-hash = "983ca492e57dad0d62577dbf3a81c20c83c672bfedbda530156335e3b3fdb864"
+hash = "8fd7565127609d043c8aaabf69b62f32cc27ba00273870b6188f350c193aaef0"
 metafile = true
 
 [[files]]
