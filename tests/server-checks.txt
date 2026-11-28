@@ -50,3 +50,9 @@ execute if entity @e[type=minecraft:villager,x=40,y=301,z=40,distance=..3] => Te
 summon minecraft:villager 14 300 0 {NoAI:1b,Tags:["t_eng"],VillagerData:{profession:"kubejs:engineer",level:1,type:"minecraft:plains"}} => Summoned
 modpack offers @e[tag=t_eng,limit=1] => emerald: 0 coin: 1 all-coins
 setblock 14 299 4 kubejs:engineer_workbench => Changed the block
+summon minecraft:boat 18 300 0 {NoGravity:1b,Tags:["t_boat"]} => Summoned
+summon minecraft:villager 18 300 0 {NoAI:1b,NoGravity:1b,Tags:["t_eng2"],VillagerData:{profession:"kubejs:engineer",level:1,type:"minecraft:plains"},Brain:{memories:{"minecraft:job_site":{value:{pos:[I;18,300,0],dimension:"minecraft:overworld"}}}}} => Summoned
+ride @e[tag=t_eng2,limit=1] mount @e[tag=t_boat,limit=1] => couldn't start riding
+tp @e[tag=t_eng2,limit=1] 40 300 0 => Teleported
+tick sprint 100 => Sprint completed @120
+execute if entity @e[tag=t_eng2,x=18,y=300,z=0,distance=..6] => Test passed

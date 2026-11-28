@@ -61,6 +61,10 @@ file = "kubejs/server_scripts/villagers/breeding.js"
 hash = "0b56150a5ce3a4216f92baa1c2e23fe278c153a351583b8a04c1852c955aed40"
 
 [[files]]
+file = "kubejs/server_scripts/villagers/engineer_anchor.js"
+hash = "3a677937059245b4d39e95eee76da1cd204a552486e10facafc65d7e528e830f"
+
+[[files]]
 file = "kubejs/server_scripts/villagers/engineer_trades.js"
 hash = "87a0452f10326e86506f5056b8ddda73ce7ca36726758a4001c73ddd05e28bf0"
 
