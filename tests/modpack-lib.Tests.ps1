@@ -32,8 +32,17 @@ modId = 'zap'
         $writer.Write($jar[1]); $writer.Dispose(); $zip.Dispose()
     }
 
+    # foo.jar also bundles a mod jar-in-jar (as Aeronautics bundles Simulated).
+    $innerBytes = New-Object System.IO.MemoryStream
+    $inner = New-Object System.IO.Compression.ZipArchive($innerBytes, [System.IO.Compression.ZipArchiveMode]::Create, $true)
+    $writer = New-Object System.IO.StreamWriter($inner.CreateEntry('META-INF/neoforge.mods.toml').Open())
+    $writer.Write("[[mods]]`nmodId = `"inner`""); $writer.Dispose(); $inner.Dispose()
+    $zip = [System.IO.Compression.ZipFile]::Open((Join-Path $dir 'foo.jar'), 'Update')
+    $stream = $zip.CreateEntry('META-INF/jarjar/inner.jar').Open()
+    $innerBytes.Position = 0; $innerBytes.CopyTo($stream); $stream.Dispose(); $zip.Dispose()
+
     $ids = (@(Get-ModIds $dir) | Sort-Object) -join ','
-    if ($ids -ne 'foo,qux') { throw "Get-ModIds returned '$ids', expected 'foo,qux'" }
+    if ($ids -ne 'foo,inner,qux') { throw "Get-ModIds returned '$ids', expected 'foo,inner,qux'" }
 
     $fails = @(Test-ModSet @('foo') $null $null)
     if ($fails.Count -ne 0) { throw "Test-ModSet with null files should pass, got: $fails" }

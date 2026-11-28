@@ -2,3 +2,8 @@
 [client.advanced.graphics.quality]
 	verticalQuality = "LOW"
 	lodChunkRenderDistanceRadius = 128
+
+# Updates come through the pack; a self-updated DH jar would differ from the server and break packwiz installs.
+[client.advanced.autoUpdater]
+	enableAutoUpdater = false
+	enableSilentUpdates = false

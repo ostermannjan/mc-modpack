@@ -10,3 +10,6 @@ locate structure nova_structures:tavern_oak => The nearest
 @file config/openpartiesandclaims-server.toml => maxPlayerClaimForceloads = 16
 @file config/friendsandfoes.json => "enableBeekeeperVillagerProfession": false
 @file config/naturalist-server.toml => lion_removed = true
+@file config/openpartiesandclaims-server.toml => "claims.forceload.offlineForceload"
+@file config/DistantHorizons.toml => enableAutoUpdater = false
+@file config/friendsandfoes.json => "generateIceologerCabinStructure": false

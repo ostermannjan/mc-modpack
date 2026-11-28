@@ -1,36 +1,49 @@
 # Shared helpers for the smoke test scripts. Dot-source this file.
 
-Add-Type -AssemblyName System.IO.Compression.FileSystem
+Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
 
 function Read-Lines([string]$Path) {
     if (-not $Path -or -not (Test-Path $Path)) { return @() }
     @(Get-Content $Path | ForEach-Object { $_.Trim() } | Where-Object { $_ -and -not $_.StartsWith('#') })
 }
 
+# Adds the modIds declared by one jar (and the jars bundled inside it) to $Ids.
+function Add-ZipModIds([System.IO.Compression.ZipArchive]$Zip, $Ids) {
+    $entry = $Zip.GetEntry('META-INF/neoforge.mods.toml')
+    if ($entry) {
+        $reader = New-Object System.IO.StreamReader($entry.Open())
+        try { $toml = $reader.ReadToEnd() } finally { $reader.Dispose() }
+        # Only modIds of the mods themselves: [[mods]] tables or an inline `mods = [ {...} ]`
+        # array. Dependency tables also contain modId keys, but reference other mods.
+        $inMods = $false; $inArray = $false
+        foreach ($line in $toml -split "`r?`n") {
+            $t = $line.Trim()
+            if (-not $inArray -and $t.StartsWith('[')) { $inMods = $t -match '^\[\[\s*mods\s*\]\]'; continue }
+            if ($t -match '^mods\s*=\s*\[') { $inArray = $true }
+            if ($inMods -or $inArray) {
+                foreach ($m in [regex]::Matches($t, 'modId\s*=\s*["'']([^"'']+)["'']')) {
+                    [void]$Ids.Add($m.Groups[1].Value.ToLowerInvariant())
+                }
+            }
+            if ($inArray -and $t -match '\]\s*$' -and $t -notmatch '^mods\s*=\s*\[\s*$') { $inArray = $false }
+        }
+    }
+    # Jar-in-jar: a forbidden or client-only mod can hide inside an allowed one.
+    foreach ($nested in @($Zip.Entries | Where-Object { $_.FullName -like 'META-INF/jarjar/*.jar' })) {
+        $buffer = New-Object System.IO.MemoryStream
+        $source = $nested.Open()
+        try { $source.CopyTo($buffer) } finally { $source.Dispose() }
+        $buffer.Position = 0
+        $inner = New-Object System.IO.Compression.ZipArchive($buffer, [System.IO.Compression.ZipArchiveMode]::Read)
+        try { Add-ZipModIds $inner $Ids } finally { $inner.Dispose() }
+    }
+}
+
 function Get-ModIds([string]$ModsDir) {
     $ids = New-Object System.Collections.Generic.HashSet[string]
     foreach ($jar in Get-ChildItem -Path $ModsDir -Filter *.jar -ErrorAction SilentlyContinue) {
         $zip = [System.IO.Compression.ZipFile]::OpenRead($jar.FullName)
-        try {
-            $entry = $zip.GetEntry('META-INF/neoforge.mods.toml')
-            if (-not $entry) { continue }
-            $reader = New-Object System.IO.StreamReader($entry.Open())
-            try { $toml = $reader.ReadToEnd() } finally { $reader.Dispose() }
-            # Only modIds of the mods themselves: [[mods]] tables or an inline `mods = [ {...} ]`
-            # array. Dependency tables also contain modId keys, but reference other mods.
-            $inMods = $false; $inArray = $false
-            foreach ($line in $toml -split "`r?`n") {
-                $t = $line.Trim()
-                if (-not $inArray -and $t.StartsWith('[')) { $inMods = $t -match '^\[\[\s*mods\s*\]\]'; continue }
-                if ($t -match '^mods\s*=\s*\[') { $inArray = $true }
-                if ($inMods -or $inArray) {
-                    foreach ($m in [regex]::Matches($t, 'modId\s*=\s*["'']([^"'']+)["'']')) {
-                        [void]$ids.Add($m.Groups[1].Value.ToLowerInvariant())
-                    }
-                }
-                if ($inArray -and $t -match '\]\s*$' -and $t -notmatch '^mods\s*=\s*\[\s*$') { $inArray = $false }
-            }
-        } finally { $zip.Dispose() }
+        try { Add-ZipModIds $zip $ids } finally { $zip.Dispose() }
     }
     @($ids)
 }

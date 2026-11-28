@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "06790a3fb59423d32b6844fe901f73a66f69db65fbdb31385fcb97ad5d0546b2"
+hash = "b951070a7388faf44247825b5c13a19404056b41435db86e0b556b8424530bd4"
 
 [[files]]
 file = "config/friendsandfoes.json"
-hash = "dff27429643db4ce5d40614807c3ce9a1503ff9ce01592c51c3759aa966c2fc4"
+hash = "22c853a3f350aab8f915bcf3cfd5e8723b28afc1b7220f8ac889a7eda8795d3c"
 
 [[files]]
 file = "config/iris.properties"
@@ -18,7 +18,7 @@ hash = "4cb1442df3dad01526a4cdd45722706adfe3ccb0e657500ac459b581a78a7ee9"
 
 [[files]]
 file = "config/openpartiesandclaims-server.toml"
-hash = "5e6356c76f1f79424025350a788f7d432e8236bb92a0bb1741fae0776f3f1c9c"
+hash = "7de0593fe9a4340c63dd6dc14515f7fc3e85c95b9644cc353f88dac40fa32955"
 
 [[files]]
 file = "mods/amendments.pw.toml"

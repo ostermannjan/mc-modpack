@@ -96,3 +96,6 @@ croptopia
 epherolib
 croptopiadelight
 distanthorizons
+# Bundled inside aeronautics_bundled (jar-in-jar)
+simulated
+aeronautics
