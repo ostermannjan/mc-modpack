@@ -33,3 +33,17 @@ modpack offers @e[tag=t_control,limit=1] => has-non-coin
 modpack vtype minecraft:desert => vtype: minecraft:desert
 modpack vtype terralith:ancient_sands => vtype: minecraft:desert
 modpack vtype terralith:frozen_cliffs => vtype: minecraft:snow
+fill 20 300 20 30 305 30 minecraft:glass hollow => Successfully filled
+setblock 22 301 22 minecraft:red_bed[part=foot,facing=south] => Changed the block
+setblock 22 301 23 minecraft:red_bed[part=head,facing=south] => Changed the block
+setblock 24 301 22 minecraft:red_bed[part=foot,facing=south] => Changed the block
+setblock 24 301 23 minecraft:red_bed[part=head,facing=south] => Changed the block
+setblock 26 301 22 minecraft:red_bed[part=foot,facing=south] => Changed the block
+setblock 26 301 23 minecraft:red_bed[part=head,facing=south] => Changed the block
+summon minecraft:villager 25 301 27 {Tags:["t_breed"],VillagerData:{profession:"minecraft:none",level:1,type:"minecraft:plains"},Inventory:[{id:"minecraft:bread",count:24}]} => Summoned
+summon minecraft:villager 26 301 27 {Tags:["t_breed"],VillagerData:{profession:"minecraft:none",level:1,type:"minecraft:plains"},Inventory:[{id:"minecraft:bread",count:24}]} => Summoned
+tick sprint 24000 => Sprint completed @400
+execute if entity @e[type=minecraft:villager,x=25,y=302,z=25,distance=..9] => count: 2
+summon minecraft:zombie_villager 40 301 40 {NoAI:1b,ConversionTime:40,Tags:["t_cure"],active_effects:[{id:"minecraft:fire_resistance",duration:4000}]} => Summoned
+tick sprint 200 => Sprint completed @120
+execute if entity @e[type=minecraft:villager,x=40,y=301,z=40,distance=..3] => Test passed

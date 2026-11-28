@@ -37,6 +37,10 @@ file = "kubejs/server_scripts/economy/offers.js"
 hash = "670b896dac7e00f2af57c9205b3b1ab90fa43ca4d3400700b510b374b9ec9e80"
 
 [[files]]
+file = "kubejs/server_scripts/villagers/breeding.js"
+hash = "0b56150a5ce3a4216f92baa1c2e23fe278c153a351583b8a04c1852c955aed40"
+
+[[files]]
 file = "kubejs/startup_scripts/modpack_lib.js"
 hash = "ce2b29b5753105927235d59722dc5ae46ce1bb727bfc928751af555097a39194"
 

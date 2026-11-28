@@ -126,6 +126,10 @@ try {
         foreach ($check in Read-Lines (Join-Path $repo 'tests/server-checks.txt')) {
             $parts = $check -split ' => ', 2
             $target = $parts[0].Trim(); $expected = $parts[1].Trim()
+            # Optional per-check timeout suffix: `... => <expected> @<seconds>` (default 60).
+            $wait = 60
+            $m = [regex]::Match($expected, '\s@(\d+)$')
+            if ($m.Success) { $wait = [int]$m.Groups[1].Value; $expected = $expected.Substring(0, $m.Index).Trim() }
             if ($target.StartsWith('@file ')) {
                 $path = Join-Path $serverDir $target.Substring(6).Trim()
                 $ok = (Test-Path $path) -and ((Get-Content $path -Raw).Contains($expected))
@@ -133,7 +137,7 @@ try {
             } else {
                 $from = $lines.Count
                 $stdin.WriteLine($target)
-                Report (Wait-ForLine $expected $from 60) "'$target' printed '$expected'"
+                Report (Wait-ForLine $expected $from $wait) "'$target' printed '$expected'"
             }
         }
     }
