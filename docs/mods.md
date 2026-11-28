@@ -31,3 +31,48 @@ Single source of truth for what is in the pack and why. Status: `fixed` (spec-ma
 |---|---|---|---|---|
 | Open Parties and Claims | mr `open-parties-and-claims` | both (client optional) | Land claims, parties, forceloading with per-player limits (250 claims, 16 forceloads); claims show on Xaero's maps | fixed |
 | FTB Library / Teams / Chunks | cf (CurseForge only) | both | Planned default for claims; replaced by Open Parties and Claims because packwiz cannot reach the CurseForge API from the dev machine. FTB Teams returns with FTB Quests in M3. | dropped: CurseForge API unreachable for packwiz; OPAC covers claims |
+
+## Addons (owner-approved 2026-11-28)
+
+Verified on Modrinth for NeoForge 1.21.1 on 2026-11-28. Owner approved all defaults plus Enchantment Industry, Track Map and Create - Xaero's map.
+
+| Mod | Source | Side | Why | Status |
+|---|---|---|---|---|
+| Create Crafts & Additions | mr `createaddition` | both | Electricity <-> rotation, wires, rolling mill | approved |
+| Create: Diesel Generators | mr `create-diesel-generators` | both | Oil, pumpjacks, fuel engines (combat turrets to be disabled in M3) | approved |
+| Create: Metallurgy | mr `create-metallurgy` | both | Foundry, melting, alloying, better ore yield | approved |
+| Create: Enchantment Industry | mr `create-enchantment-industry` | both | Industrial XP and enchanting (vanilla enchants) | approved |
+| Create: Vintage (unofficial port) | mr `create-vintage-unofficial-port` | both | Extra processing machines | dropped: owner declined |
+| Create: Connected | mr `create-connected` | both | QoL kinetic/logistics blocks | approved |
+| Create Factory Logistics | mr `create_factory_logistics` | both | Fluids in the package network | approved |
+| Create: Extra Gauges (+ Deployer API) | mr `extra-gauges` | both | More factory-panel gauges | approved |
+| Create: Mobile Packages | mr `create-mobile-packages` | both | Drone delivery to players; bypasses trains/airships for freight | dropped: owner declined |
+| Create Railways Navigator | mr `create-railways-navigator` | both | Route planner, better display boards | approved |
+| Create Train Parts | mr `create-train-parts` | both | Crossing gates, train steps, sliding windows | approved |
+| Create: Track Map (fork) | mr `create-track-map-unofficial-fork` | server | Live web map of trains; needs an extra port on the host | approved |
+| Create: Train Perspective | mr `create-train-perspective` | client | Camera tilts with the train | dropped: owner declined |
+| Create Deco | mr `create-deco` | both | Industrial block sets | approved |
+| Create: Copycats+ | mr `copycats` | both | All copycat shapes | approved |
+| Create: Framed | mr `create-framed` | both | Create-style windows and doors | approved |
+| Create: Bits 'n' Bobs | mr `create-bits-n-bobs` | both | Chain drives, nixie boards, chairs | approved |
+| Create Encased | mr `create-encased` | both | Encased shafts/cogs in all casings | approved |
+| Create: Design n' Decor | mr `create-design-n-decor` | both | More factory deco | dropped: owner declined |
+| Farmer's Delight | mr `farmers-delight` | both | Cooking and farming base | approved |
+| Create: Central Kitchen | mr `create-central-kitchen` | both | Automates Farmer's Delight with Create | approved |
+| Create: Integrated Farming | mr `create-integrated-farming` | both | Harvester, fishing net | approved |
+| JEI | mr `jei` | both | Recipe viewer (Create integration) | approved |
+| Jade | mr `jade` | both | Block info tooltip | approved |
+| Xaero's Minimap + World Map | mr `xaeros-minimap`, `xaeros-world-map` | client | Maps; show OPAC claims | approved |
+| Create - Xaero's map | mr `create-xaeros-map` | client | Airships on Xaero's maps | approved |
+| AppleSkin | mr `appleskin` | both | Hunger/saturation display | approved |
+| GraveStone Mod | mr `gravestone-mod` | both | Keeps items safe on death | approved |
+| Simple Backups | mr `simple-backups` | server | Scheduled backups (skip if host backs up) | dropped: owner declined |
+| ModernFix, FerriteCore | mr `modernfix`, `ferrite-core` | both | Load time and memory | approved |
+| ImmediatelyFast | mr `immediatelyfast` | client | Faster UI/text rendering | approved |
+| spark | mr `spark` | both | Lag profiler | approved |
+
+Rejected in research: Create: New Age / Power Grid / TFMG / Create Nuclear (overlap with Crafts & Additions + Diesel), Slice & Dice (overlaps Central Kitchen), Create: Power Loader (overlaps OPAC forceloading), Hypertubes (competes with trains), Create Jetpack / Stuff 'N Additions (flight), Big Cannons (combat), AllTheLeaks (CurseForge only for now), Lithium/C2ME/ServerCore (risky with Sable, Tectonic, Distant Horizons).
+
+Pulled in as dependencies: Create: Dragons Plus, Create: Deployer API, Kotlin for Forge, Azimuth API, Strut Your Stuff, MezzConfig, DragonLib (added by hand: Railways Navigator 0.10.1 requires DragonLib >= 3.0.28 but does not declare it).
+
+Known harmless log noise: optional-compat loot tables/recipes for absent mods (Create Encased slicers, Create Deco placard, Factory Logistics chemical gauge/barrel packager), Sable physics tags for copycat catwalks, Struts client mixin skipped on the server. Track Map runs an HTTP server; the port must be opened on the host in M4.

@@ -24,3 +24,34 @@ betterfortresses
 betterendisland
 # Multiplayer
 openpartiesandclaims
+# Curated addons (Task 4)
+createaddition
+farmersdelight
+jei
+jade
+appleskin
+gravestone
+modernfix
+ferritecore
+spark
+copycats
+createdieselgenerators
+createmetallurgy
+create_enchantment_industry
+create_dragons_plus
+create_connected
+create_factory_logistics
+extra_gauges
+deployer
+createrailwaysnavigator
+dragonlib
+create_train_parts
+createtrackmap
+createdeco
+createframed
+bits_n_bobs
+azimuth
+struts
+createcasing
+create_central_kitchen
+create_integrated_farming
