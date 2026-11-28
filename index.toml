@@ -25,8 +25,12 @@ file = "kubejs/config/web_server.json"
 hash = "bafa949b91f6db0d3cf3c4ed986f61bbc9d682bfb949926971396c07b47a8cd2"
 
 [[files]]
+file = "kubejs/data/neoforge/data_maps/worldgen/biome/villager_types.json"
+hash = "9284f0071290736909889e1f2eebebbe27fca5bc0bba152ee9499e2fdb73c26a"
+
+[[files]]
 file = "kubejs/server_scripts/dev_commands.js"
-hash = "3173036b98bc23e822e3023179b538f55058941ec30a7d139fd556559eefe9ab"
+hash = "b36ac7ec4383f8fd31e2de8cebba59416d974ee46aa0a5e1a20d1c78aea6c8b3"
 
 [[files]]
 file = "kubejs/server_scripts/economy/offers.js"

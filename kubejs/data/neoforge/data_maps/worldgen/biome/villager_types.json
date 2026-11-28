@@ -1,0 +1,10 @@
+{
+  "values": {
+    "#biome_tag_villagers:villager_desert": { "villager_type": "minecraft:desert" },
+    "#biome_tag_villagers:villager_jungle": { "villager_type": "minecraft:jungle" },
+    "#biome_tag_villagers:villager_savanna": { "villager_type": "minecraft:savanna" },
+    "#biome_tag_villagers:villager_snowy": { "villager_type": "minecraft:snow" },
+    "#biome_tag_villagers:villager_swamp": { "villager_type": "minecraft:swamp" },
+    "#biome_tag_villagers:villager_taiga": { "villager_type": "minecraft:taiga" }
+  }
+}

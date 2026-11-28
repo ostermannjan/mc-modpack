@@ -30,3 +30,6 @@ summon supplementaries:red_merchant 8 300 0 {NoAI:1b,Tags:["t_red"]} => Summoned
 modpack offers @e[tag=t_red,limit=1] => all-coins
 summon minecraft:villager 12 300 0 {NoAI:1b,Tags:["t_control"],VillagerData:{profession:"minecraft:farmer",level:1,type:"minecraft:plains"},Offers:{Recipes:[{buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:bread",count:1},maxUses:12}]}} => Summoned
 modpack offers @e[tag=t_control,limit=1] => has-non-coin
+modpack vtype minecraft:desert => vtype: minecraft:desert
+modpack vtype terralith:ancient_sands => vtype: minecraft:desert
+modpack vtype terralith:frozen_cliffs => vtype: minecraft:snow

@@ -1,5 +1,9 @@
 // Op-only /modpack command: exposes economy functions and world queries to the server
 // console so the smoke tests (scripts/smoke-server.ps1) can assert them.
+const $Registries = Java.loadClass('net.minecraft.core.registries.Registries')
+const $BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+const $ResourceKey = Java.loadClass('net.minecraft.resources.ResourceKey')
+const $VillagerType = Java.loadClass('net.minecraft.world.entity.npc.VillagerType')
 
 ServerEvents.commandRegistry(event => {
   const { commands: Commands, arguments: Arguments } = event
@@ -24,6 +28,20 @@ ServerEvents.commandRegistry(event => {
                   Arguments.INTEGER.getResult(ctx, 'emeralds'))
                 return say(ctx, `price: ${p.count} ${p.id}`)
               }))))))
+    // modpack vtype <biome>: villager type a villager born in that biome gets
+    .then(Commands.literal('vtype')
+      .then(Commands.argument('biome', Arguments.RESOURCE_LOCATION.create(event))
+        .executes(ctx => {
+          try {
+            let id = Arguments.RESOURCE_LOCATION.getResult(ctx, 'biome')
+            let biomes = ctx.source.server.registryAccess().registryOrThrow($Registries.BIOME)
+            let holder = biomes.getHolderOrThrow($ResourceKey.create($Registries.BIOME, id))
+            let type = $VillagerType.byBiome(holder)
+            return say(ctx, `vtype: ${$BuiltInRegistries.VILLAGER_TYPE.getKey(type)}`)
+          } catch (e) {
+            return say(ctx, `vtype error: ${e}`)
+          }
+        })))
     // modpack offers <merchant>: generates the offers and reports whether all are coin-priced
     .then(Commands.literal('offers')
       .then(Commands.argument('target', Arguments.ENTITY.create(event))
