@@ -1,0 +1,8 @@
+.superpowers/
+.run/
+exports/
+docs/
+scripts/
+tests/
+server/
+README.md
