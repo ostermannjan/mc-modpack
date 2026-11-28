@@ -56,3 +56,13 @@ ride @e[tag=t_eng2,limit=1] mount @e[tag=t_boat,limit=1] => couldn't start ridin
 tp @e[tag=t_eng2,limit=1] 40 300 0 => Teleported
 tick sprint 100 => Sprint completed @120
 execute if entity @e[tag=t_eng2,x=18,y=300,z=0,distance=..6] => Test passed
+forceload add 920 920 1080 1080 => to be force loaded @300
+place structure ctov:large/village_plains 1000 0 1000 => Generated structure @300
+modpack poi kubejs:engineer_workbench 1000 1000 120 => poi: 1
+execute if entity @e[type=minecraft:villager,x=880,y=-64,z=880,dx=240,dy=400,dz=240,nbt={VillagerData:{profession:"kubejs:engineer"}}] => count: 1
+forceload add 2920 2920 3080 3080 => to be force loaded @300
+place structure ctov:small/village_plains 3000 0 3000 => Generated structure @300
+modpack poi kubejs:engineer_workbench 3000 3000 120 => poi: 0
+forceload add 6920 6920 7080 7080 => to be force loaded @300
+place structure ctov:large/village_desert 7000 0 7000 => Generated structure @300
+modpack poi kubejs:engineer_workbench 7000 7000 120 => poi: 1

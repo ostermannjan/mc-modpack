@@ -4,6 +4,8 @@ const $Registries = Java.loadClass('net.minecraft.core.registries.Registries')
 const $BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 const $ResourceKey = Java.loadClass('net.minecraft.resources.ResourceKey')
 const $VillagerType = Java.loadClass('net.minecraft.world.entity.npc.VillagerType')
+const $BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+const $Occupancy = Java.loadClass('net.minecraft.world.entity.ai.village.poi.PoiManager$Occupancy')
 
 ServerEvents.commandRegistry(event => {
   const { commands: Commands, arguments: Arguments } = event
@@ -42,6 +44,30 @@ ServerEvents.commandRegistry(event => {
             return say(ctx, `vtype error: ${e}`)
           }
         })))
+    // modpack poi <poi type> <x> <z> <radius>: number of registered POIs of that type
+    .then(Commands.literal('poi')
+      .then(Commands.argument('type', Arguments.RESOURCE_LOCATION.create(event))
+        .then(Commands.argument('x', Arguments.INTEGER.create(event))
+          .then(Commands.argument('z', Arguments.INTEGER.create(event))
+            .then(Commands.argument('radius', Arguments.INTEGER.create(event))
+              .executes(ctx => {
+                try {
+                  let type = String(Arguments.RESOURCE_LOCATION.getResult(ctx, 'type'))
+                  let level = ctx.source.level
+                  let x = Arguments.INTEGER.getResult(ctx, 'x'), z = Arguments.INTEGER.getResult(ctx, 'z')
+                  let radius = Arguments.INTEGER.getResult(ctx, 'radius')
+                  // POIs are indexed by full block position; scan the whole height at x/z.
+                  let center = $BlockPos.containing(x, 64, z)
+                  let n = level.getPoiManager().getInRange(
+                    holder => String(holder.unwrapKey().get().location()) == type,
+                    center, radius + 400, $Occupancy.ANY)
+                    .filter(p => Math.abs(p.getPos().getX() - x) <= radius && Math.abs(p.getPos().getZ() - z) <= radius)
+                    .count()
+                  return say(ctx, `poi: ${n}`)
+                } catch (e) {
+                  return say(ctx, `poi error: ${e}`)
+                }
+              }))))))
     // modpack offers <merchant>: generates the offers and reports whether all are coin-priced
     .then(Commands.literal('offers')
       .then(Commands.argument('target', Arguments.ENTITY.create(event))

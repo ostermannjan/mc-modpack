@@ -50,7 +50,7 @@ hash = "9284f0071290736909889e1f2eebebbe27fca5bc0bba152ee9499e2fdb73c26a"
 
 [[files]]
 file = "kubejs/server_scripts/dev_commands.js"
-hash = "b36ac7ec4383f8fd31e2de8cebba59416d974ee46aa0a5e1a20d1c78aea6c8b3"
+hash = "533d88ac732f4556ed68e8adbf6ca4a5305e25874776d7467de05847f1cde013"
 
 [[files]]
 file = "kubejs/server_scripts/economy/offers.js"
@@ -63,6 +63,10 @@ hash = "0b56150a5ce3a4216f92baa1c2e23fe278c153a351583b8a04c1852c955aed40"
 [[files]]
 file = "kubejs/server_scripts/villagers/engineer_anchor.js"
 hash = "3a677937059245b4d39e95eee76da1cd204a552486e10facafc65d7e528e830f"
+
+[[files]]
+file = "kubejs/server_scripts/villagers/engineer_placement.js"
+hash = "ba41d5d8333d484008f12f19d8b18a4e9cc8619a5a8ab948b041741749d895e6"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/engineer_trades.js"
