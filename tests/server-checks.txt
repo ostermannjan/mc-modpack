@@ -90,3 +90,9 @@ modpack recipe bountiful:decree => recipe: absent
 @file config/openpartiesandclaims-server.toml => primaryPartySystem = "ftb_teams"
 modpack recipe bosses_of_mass_destruction:levitation_block => recipe: absent
 modpack locatefar bosses_of_mass_destruction:lich_tower => locatefar: found @300
+summon minecraft:villager 30 300 4 {NoAI:1b,Tags:["t_eng_l1"],VillagerData:{profession:"kubejs:engineer",level:1,type:"minecraft:plains"}} => Summoned
+modpack offerlist @e[tag=t_eng_l1,limit=1] => kubejs:brass_blueprint
+summon minecraft:villager 30 300 8 {NoAI:1b,Tags:["t_eng_l3"],VillagerData:{profession:"kubejs:engineer",level:3,type:"minecraft:plains"}} => Summoned
+modpack offerlist @e[tag=t_eng_l3,limit=1] => kubejs:precision_bearing
+summon minecraft:villager 30 300 12 {NoAI:1b,Tags:["t_eng_l5"],VillagerData:{profession:"kubejs:engineer",level:5,type:"minecraft:plains"}} => Summoned
+modpack offerlist @e[tag=t_eng_l5,limit=1] => kubejs:engineering_charter

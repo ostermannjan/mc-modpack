@@ -50,11 +50,11 @@ hash = "117851b1f833246bd64df16fd93654a83ca2176d8dd729b2d0418c6b04d049d9"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/de_de.json"
-hash = "e566b07007b18e869da2d6801d9587ac26fdce6833d3595d2177394a0137d2a2"
+hash = "f95529ba890b222bae052cec06a65a2656db539805f866d2ff9a037068bf8f69"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "df398b90ed52e761c54d2604dc543f53cdee53cd954d08ff52baf3a6f9d27563"
+hash = "10a8e8db8f562fd9dc67ee7ed73a88bfb8e806fe6ec14b4b67c3a606038757d8"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/engineer_workbench.png"
@@ -67,6 +67,30 @@ hash = "e2d46c63e87d6038a2555a51a0165a4ecb921fff36d6d1da0cca09e1f5773b59"
 [[files]]
 file = "kubejs/assets/kubejs/textures/entity/zombie_villager/profession/engineer.png"
 hash = "e2d46c63e87d6038a2555a51a0165a4ecb921fff36d6d1da0cca09e1f5773b59"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/brass_blueprint.png"
+hash = "80e7ad858a02c5d0a8a88b813468d08e21dfc33026c3e624c6d6dd5c625c3168"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/engineering_charter.png"
+hash = "48a3f09799cc7f5e29108c9db34556b914d799b3c63a0cb73a5faac34ad58e13"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/master_seal.png"
+hash = "f13fa534fa547b155d108a13009b520f080dd4368297c1335c263d9f08fefcb5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/precision_bearing.png"
+hash = "12fd3f51dde9bcbc2279f68488ead178fb2b37233bc73745e5fa8358f05841b9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/rail_seal.png"
+hash = "0e8388602d8a020cceeebd54b7d68a6b7dbb859edc39f38b60e4e2307b1eeb52"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/sky_compass.png"
+hash = "7f8004f9b13c4330a91ab672e393ace36247930707fc00cf1247687c07b96c8b"
 
 [[files]]
 file = "kubejs/config/web_server.json"
@@ -134,7 +158,7 @@ hash = "a14b92e5e17c18f23722366b8e2411e39f0c3fa71bd7d41938cabc244cd5cf17"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/engineer_trades.js"
-hash = "87a0452f10326e86506f5056b8ddda73ce7ca36726758a4001c73ddd05e28bf0"
+hash = "447950b48bc135bda8d6941c428e5dc7d4729cec856b00e0188585fa2fb6c07d"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/village_life.js"
@@ -143,6 +167,10 @@ hash = "49270402af892882bbf78f4f644d10217be7337cbebf26c14eaef8b44430c946"
 [[files]]
 file = "kubejs/startup_scripts/engineer.js"
 hash = "9af61e0c06181b5f58380c0bbd9171626dc3aa68ecede043778da9fd37a7caa9"
+
+[[files]]
+file = "kubejs/startup_scripts/gate_items.js"
+hash = "6526904350c15dade005528ffa2606acf957f2471853030f75be94e11e949ce5"
 
 [[files]]
 file = "kubejs/startup_scripts/modpack_lib.js"

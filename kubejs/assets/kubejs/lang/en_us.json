@@ -1,4 +1,10 @@
 {
   "block.kubejs.engineer_workbench": "Engineer's Workbench",
-  "entity.minecraft.villager.kubejs.engineer": "Engineer"
+  "entity.minecraft.villager.kubejs.engineer": "Engineer",
+  "item.kubejs.brass_blueprint": "Brass Blueprint",
+  "item.kubejs.rail_seal": "Railway Seal",
+  "item.kubejs.sky_compass": "Sky Compass",
+  "item.kubejs.precision_bearing": "Precision Bearing",
+  "item.kubejs.engineering_charter": "Engineering Charter",
+  "item.kubejs.master_seal": "Master Seal"
 }

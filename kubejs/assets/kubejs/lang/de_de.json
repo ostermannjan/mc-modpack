@@ -1,4 +1,10 @@
 {
   "block.kubejs.engineer_workbench": "Ingenieurs-Werkbank",
-  "entity.minecraft.villager.kubejs.engineer": "Ingenieur"
+  "entity.minecraft.villager.kubejs.engineer": "Ingenieur",
+  "item.kubejs.brass_blueprint": "Messing-Bauplan",
+  "item.kubejs.rail_seal": "Eisenbahnsiegel",
+  "item.kubejs.sky_compass": "Himmelskompass",
+  "item.kubejs.precision_bearing": "Präzisionslager",
+  "item.kubejs.engineering_charter": "Ingenieurs-Urkunde",
+  "item.kubejs.master_seal": "Meister-Siegel"
 }
