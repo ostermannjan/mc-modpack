@@ -114,3 +114,12 @@ villagernames
 randomvillagenames
 smarterfarmers
 collective
+# Progression (M3)
+ftbquests
+ftblibrary
+ftbteams
+lootjs
+bosses_of_mass_destruction
+ftbxmodcompat
+cerbons_api
+cloth_config

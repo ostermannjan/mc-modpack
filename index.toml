@@ -30,7 +30,7 @@ hash = "4cb1442df3dad01526a4cdd45722706adfe3ccb0e657500ac459b581a78a7ee9"
 
 [[files]]
 file = "config/openpartiesandclaims-server.toml"
-hash = "7de0593fe9a4340c63dd6dc14515f7fc3e85c95b9644cc353f88dac40fa32955"
+hash = "ba8755df927f685ff2aad02caf74f8c2b98eadb67db387142235365e596c4f0e"
 
 [[files]]
 file = "config/serilum/randomvillagenames.json"
@@ -77,6 +77,10 @@ file = "kubejs/data/bettercaravans/caravan_trades/default.json"
 hash = "5d221cbc9012aa19a880cb39a4e508b8077d4bb6c92a6b38752ccc8f1be05845"
 
 [[files]]
+file = "kubejs/data/bosses_of_mass_destruction/tags/worldgen/biome/has_structure/lich_tower.json"
+hash = "99ced860e4a5182e7d4f1c49bf1fda19d41adfb450a643cb4803488f50cc5b4c"
+
+[[files]]
 file = "kubejs/data/modpack/bounty_pools/modpack/_all_objs.json"
 hash = "69fb4a86a6a4a385efaa1681c5cdba8062c0ace9a2ea9a705be14a05aa4f56b7"
 
@@ -102,7 +106,7 @@ hash = "9284f0071290736909889e1f2eebebbe27fca5bc0bba152ee9499e2fdb73c26a"
 
 [[files]]
 file = "kubejs/server_scripts/dev_commands.js"
-hash = "ae882e10d64eed51be3d06e99e02bec4a337f2670e727b13904eb52c0ed9714c"
+hash = "de01283095c4efac4ea4947951dc95c92ebe1b33e475c1ea1857fdc135f49a28"
 
 [[files]]
 file = "kubejs/server_scripts/economy/bounties.js"
@@ -111,6 +115,10 @@ hash = "de4c63b8516268a2ce4d0f86725d5af52a657b0f1eba982303a04d595b4165d5"
 [[files]]
 file = "kubejs/server_scripts/economy/offers.js"
 hash = "e5b0e0df4477c8b51d1de373ee2f34e12238ac3f80018000b8793a0ff4b9a401"
+
+[[files]]
+file = "kubejs/server_scripts/progression/bosses.js"
+hash = "b412605c5828bb8d3a5020cf91806f1e545338fddc2d2488b408afa22b55ba4a"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/breeding.js"
@@ -191,6 +199,11 @@ hash = "e68559f0164e1ce73b51a916577489b63bc2801ea6ee73594ea9a8eb370f22ea"
 metafile = true
 
 [[files]]
+file = "mods/bosses-of-mass-destruction-forge.pw.toml"
+hash = "74143850a12b0f9daf3ef2c503e61141319f3715a48a2fde53bc31b3c9719788"
+metafile = true
+
+[[files]]
 file = "mods/bountiful.pw.toml"
 hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
@@ -198,6 +211,16 @@ metafile = true
 [[files]]
 file = "mods/brewin-and-chewin.pw.toml"
 hash = "22d9510588b081cf9905f6549d24bc11012aa8d9c7d38a8619ab9db5ccb7b9a8"
+metafile = true
+
+[[files]]
+file = "mods/cerbons-api.pw.toml"
+hash = "479dab388743fb59d3399d2d87a0a7dc0819a4184b74f734fa9cc1eecdd6f6f6"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
 metafile = true
 
 [[files]]
@@ -456,6 +479,26 @@ hash = "222486a7dc5c6f8443d1520f36d6da41e74bfa191263c5188c4db7a999043bc8"
 metafile = true
 
 [[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "1c653566b0cea97e9282c23458a28b7de879e5fd226f5bb3455502adabfc839d"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "4c973a826e4e866c3fb4d1813ebdf649526af21a332a83856ae4a2fd57362283"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-xmod-compat.pw.toml"
+hash = "2cfad52dbc5bd12df95bf3b3f8de574bb7d185a90caaf32829a9b19bc98aebe8"
+metafile = true
+
+[[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "108739f2fdaa6a885a3217ae692b2521ab10b8e71fa1222c67274ea0562649a5"
 metafile = true
@@ -523,6 +566,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
+metafile = true
+
+[[files]]
+file = "mods/lootjs.pw.toml"
+hash = "e42581d8eb65aa947dcbe6edb71b2082e84f31936b01f131758395d88dabc919"
 metafile = true
 
 [[files]]

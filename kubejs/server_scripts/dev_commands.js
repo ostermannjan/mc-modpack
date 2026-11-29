@@ -5,6 +5,7 @@ const $BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltIn
 const $ResourceKey = Java.loadClass('net.minecraft.resources.ResourceKey')
 const $VillagerType = Java.loadClass('net.minecraft.world.entity.npc.VillagerType')
 const $BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+const $HolderSet = Java.loadClass('net.minecraft.core.HolderSet')
 const $Occupancy = Java.loadClass('net.minecraft.world.entity.ai.village.poi.PoiManager$Occupancy')
 
 ServerEvents.commandRegistry(event => {
@@ -116,6 +117,22 @@ ServerEvents.commandRegistry(event => {
         .executes(ctx => {
           let present = ctx.source.server.getRecipeManager().byKey(Arguments.RESOURCE_LOCATION.getResult(ctx, 'id')).isPresent()
           return say(ctx, `recipe: ${present ? 'present' : 'absent'}`)
+        })))
+    // modpack locatefar <structure>: nearest structure within 200 chunks of the command source
+    .then(Commands.literal('locatefar')
+      .then(Commands.argument('structure', Arguments.RESOURCE_LOCATION.create(event))
+        .executes(ctx => {
+          try {
+            let level = ctx.source.level
+            let registry = level.registryAccess().registryOrThrow($Registries.STRUCTURE)
+            let holder = registry['getHolder(net.minecraft.resources.ResourceKey)']($ResourceKey.create($Registries.STRUCTURE, Arguments.RESOURCE_LOCATION.getResult(ctx, 'structure')))
+            if (!holder.isPresent()) return say(ctx, 'locatefar: unknown structure')
+            let found = level.getChunkSource().getGenerator().findNearestMapStructure(level,
+              $HolderSet['direct(java.util.List)']([holder.get()]), $BlockPos.containing(ctx.source.position), 200, false)
+            return say(ctx, found == null ? 'locatefar: none' : `locatefar: found ${found.getFirst().getX()} ${found.getFirst().getZ()}`)
+          } catch (e) {
+            return say(ctx, `locatefar error: ${e}`)
+          }
         })))
     // modpack offers <merchant>: generates the offers and reports whether all are coin-priced
     .then(Commands.literal('offers')

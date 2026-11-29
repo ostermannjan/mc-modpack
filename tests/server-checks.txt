@@ -87,3 +87,6 @@ execute if entity @e[tag=t_baby] => Test passed
 modpack recipe bountiful:bountyboard => recipe: absent
 modpack recipe bountiful:decree => recipe: absent
 @file config/bountiful/bountiful.json => "canBreak": false
+@file config/openpartiesandclaims-server.toml => primaryPartySystem = "ftb_teams"
+modpack recipe bosses_of_mass_destruction:levitation_block => recipe: absent
+modpack locatefar bosses_of_mass_destruction:lich_tower => locatefar: found @300
