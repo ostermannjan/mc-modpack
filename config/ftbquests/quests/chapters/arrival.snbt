@@ -179,7 +179,7 @@
 					id: "A7C194F809EC2DD5"
 					type: "item"
 					item: {
-						id: "numismatics:bevel"
+						id: "numismatics:spur"
 						count: 1
 					}
 					count: 1L

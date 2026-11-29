@@ -96,28 +96,35 @@ summon minecraft:villager 30 300 8 {NoAI:1b,Tags:["t_eng_l3"],VillagerData:{prof
 modpack offerlist @e[tag=t_eng_l3,limit=1] => kubejs:precision_bearing
 summon minecraft:villager 30 300 12 {NoAI:1b,Tags:["t_eng_l5"],VillagerData:{profession:"kubejs:engineer",level:5,type:"minecraft:plains"}} => Summoned
 modpack offerlist @e[tag=t_eng_l5,limit=1] => kubejs:engineering_charter
-modpack recipesfor create:brass_hand => recipesfor: 1 modpack:brass_hand
-modpack inputs modpack:brass_hand => kubejs:brass_blueprint
+modpack recipesfor create:brass_hand => recipesfor: 1 modpack:brass_hand_manual_only
+modpack inputs modpack:brass_hand_manual_only => kubejs:brass_blueprint
 modpack recipesfor create:controls => recipesfor: 1 modpack:controls
 modpack inputs modpack:controls => kubejs:rail_seal
-modpack recipesfor simulated:physics_assembler => recipesfor: 1 modpack:physics_assembler
-modpack inputs modpack:physics_assembler => kubejs:sky_compass
-modpack recipesfor simulated:swivel_bearing => recipesfor: 1 modpack:swivel_bearing
-modpack inputs modpack:swivel_bearing => kubejs:sky_compass
+modpack recipesfor simulated:physics_assembler => recipesfor: 1 modpack:physics_assembler_manual_only
+modpack inputs modpack:physics_assembler_manual_only => kubejs:sky_compass
+modpack recipesfor simulated:swivel_bearing => recipesfor: 1 modpack:swivel_bearing_manual_only
+modpack inputs modpack:swivel_bearing_manual_only => kubejs:sky_compass
 modpack recipesfor aeronautics:propeller_bearing => recipesfor: 1 modpack:propeller_bearing
 modpack inputs modpack:propeller_bearing => kubejs:precision_bearing
 modpack recipesfor kubejs:sky_compass => recipesfor: 1 modpack:sky_compass
 modpack inputs modpack:sky_compass => bosses_of_mass_destruction:ancient_anima
 modpack recipesfor kubejs:master_seal => recipesfor: 1 modpack:master_seal
 modpack inputs modpack:master_seal => bosses_of_mass_destruction:blazing_eye bosses_of_mass_destruction:obsidian_heart
-modpack recipesfor aeronautics:gyroscopic_propeller_bearing => recipesfor: 1 modpack:gyroscopic_propeller_bearing
-modpack inputs modpack:gyroscopic_propeller_bearing => kubejs:master_seal
-modpack recipesfor aeronautics:smart_propeller => recipesfor: 1 modpack:smart_propeller
-modpack inputs modpack:smart_propeller => kubejs:master_seal
-modpack recipesfor simulated:navigation_table => recipesfor: 1 modpack:navigation_table
-modpack inputs modpack:navigation_table => kubejs:master_seal
+modpack recipesfor aeronautics:gyroscopic_propeller_bearing => recipesfor: 1 modpack:gyroscopic_propeller_bearing_manual_only
+modpack inputs modpack:gyroscopic_propeller_bearing_manual_only => kubejs:master_seal
+modpack recipesfor aeronautics:smart_propeller => recipesfor: 1 modpack:smart_propeller_manual_only
+modpack inputs modpack:smart_propeller_manual_only => kubejs:master_seal
+modpack recipesfor simulated:navigation_table => recipesfor: 1 modpack:navigation_table_manual_only
+modpack inputs modpack:navigation_table_manual_only => kubejs:master_seal
 modpack loot nova_structures:chests/dungeon_5 200 kubejs:rail_seal => present
 modpack loot betterdungeons:zombie_dungeon/chests/common 200 kubejs:rail_seal => absent
 modpack loot betterdungeons:zombie_dungeon/chests/common 200 create:andesite_alloy => present
 modpack loot betterstrongholds:chests/armoury 200 kubejs:rail_seal => present
 modpack quests => quests: 3 chapters 25 quests
+modpack recipesfor aeronautics:andesite_propeller => recipesfor: 1 modpack:andesite_propeller
+modpack inputs modpack:andesite_propeller => kubejs:precision_bearing
+modpack recipesfor create:track_station => recipesfor: 1 modpack:track_station
+modpack inputs modpack:track_station => kubejs:precision_bearing
+execute in minecraft:the_end positioned 0 64 0 run modpack locatefar bosses_of_mass_destruction:lich_tower => locatefar: none @300
+@file config/visiting-villagers-common.toml => minVillagersForSpawn = 10
+modpack loot betterjungletemples:archaeology/emerald 50 kubejs:rail_seal => absent

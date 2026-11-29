@@ -6,7 +6,7 @@
 	#Minimum number of villagers required in a village for visitors to start spawning.
 	# Default: 6
 	# Range: 1 ~ 100
-	minVillagersForSpawn = 6
+	minVillagersForSpawn = 10
 	#Minimum number of iron golems required in a village for visitors to start spawning.
 	# Default: 1
 	# Range: 0 ~ 50
@@ -16,7 +16,7 @@
 	#Percentage of villagers that can be visitors. (0-100)
 	# Default: 100
 	# Range: 0 ~ 100
-	visitorSpawnPercentage = 100
+	visitorSpawnPercentage = 40
 	#Maximum number of adult visitors that can spawn in a single check cycle.
 	# Default: 3
 	# Range: 1 ~ 10
@@ -24,7 +24,7 @@
 	#Percentage chance that a 'DEFAULT' variant visitor will have trades. (0-100)
 	# Default: 40
 	# Range: 0 ~ 100
-	defaultVisitorTradeChance = 40
+	defaultVisitorTradeChance = 25
 
 ["Baby Visitors"]
 	#Minimum number of adult visitors required to start spawning babies.

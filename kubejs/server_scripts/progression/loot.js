@@ -3,8 +3,8 @@
 // LootJS.lootTables edits the table data once at datapack load; nothing runs when a chest
 // rolls (LootJS modifiers/onDrop would run JS on whatever thread rolls the table).
 const EARLY_TABLES = /^(betterdungeons:.*|nova_structures:chests\/(dungeon_[1-3]|food_supply|mining_supply|water_supply|firewatch_tower|badland_miner_outpost.*|hamlet\/.*|village\/.*)|minecraft:chests\/abandoned_mineshaft)$/
-const MID_TABLES = /^(nova_structures:chests\/(dungeon_[4-7]|illager_.*|pillager_outpost_treasure|stray_fort_.*|ruin_loot_master|undead_crypts_grave|bunker_altar|mangrove_witchhud|tavern_quest|desert_ruins\/.*|jungle_ruins\/.*|conduit_ruin\/.*|creeping_crypt\/.*|shrine\/.*|witch_villa\/.*|toxic_lair\/.*)|better(deserttemples|jungletemples|witchhuts):.*)$/
-const HARD_TABLES = /^(better(strongholds|fortresses|oceanmonuments):.*|nova_structures:chests\/(end_castle|end_lighthouse|lone_citadel|nether_keep|nether_port|nether_skeleton_tower|piglin_camp|piglin_donjon|piglin_outstation|trident_trial_monument)\/.*)$/
+const MID_TABLES = /^(nova_structures:chests\/(dungeon_[4-7]|illager_.*|pillager_outpost_treasure|stray_fort_.*|ruin_loot_master|undead_crypts_grave|bunker_altar|mangrove_witchhud|desert_ruins\/.*|jungle_ruins\/.*|conduit_ruin\/.*|creeping_crypt\/.*|shrine\/.*|witch_villa\/.*|toxic_lair\/.*)|better(deserttemples|jungletemples|witchhuts):chests\/.*)$/
+const HARD_TABLES = /^(better(strongholds|fortresses|oceanmonuments):chests\/.*|nova_structures:chests\/(end_castle|end_lighthouse|lone_citadel|nether_keep|nether_port|nether_skeleton_tower|piglin_camp|piglin_donjon|piglin_outstation|trident_trial_monument)\/.*)$/
 
 LootJS.lootTables(event => {
   event.modifyLootTables(EARLY_TABLES).createPool(pool => {
@@ -24,7 +24,7 @@ LootJS.lootTables(event => {
   })
   event.modifyLootTables(HARD_TABLES).createPool(pool => {
     pool.rolls(1)
-    pool.addEntry(LootEntry.of('kubejs:rail_seal', [1, 2]).withWeight(35))
+    pool.addEntry(LootEntry.of('kubejs:rail_seal').withWeight(35))
     pool.addEntry(LootEntry.of('create:precision_mechanism', [1, 2]).withWeight(25))
     pool.addEntry(LootEntry.of('create:sturdy_sheet', [1, 3]).withWeight(15))
     pool.addEntry(LootEntry.empty().withWeight(25))

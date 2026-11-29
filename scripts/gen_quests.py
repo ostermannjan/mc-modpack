@@ -28,39 +28,39 @@ CHAPTERS = [
         ("welcome", "Willkommen!", ["Willkommen auf dem Server!", "Create steht im Mittelpunkt: Maschinen, Züge und später Luftschiffe.",
                                      "Bezahlt wird überall mit Münzen. Dorfbewohner, Händler und Auftragsbretter nehmen nur Münzen.",
                                      "Hier ist ein kleines Startgeld."], ("checkmark",), ("numismatics:cog", 2), [], 0, 0),
-        ("alloy", "Andesit-Legierung", ["Andesit-Legierung ist das Herz der ersten Create-Stufe."], ("item", "create:andesite_alloy", 16), ("numismatics:bevel", 1), ["welcome"], 2, 0),
+        ("alloy", "Andesitlegierung", ["Andesitlegierung ist das Herz der ersten Create-Stufe."], ("item", "create:andesite_alloy", 16), ("numismatics:bevel", 1), ["welcome"], 2, 0),
         ("water_wheel", "Erste Drehkraft", ["Ein Wasserrad liefert die erste Drehkraft für deine Maschinen."], ("item", "create:water_wheel", 1), ("numismatics:bevel", 1), ["alloy"], 4, -1),
         ("press", "Mechanische Presse", ["Pressen machen aus Barren Bleche."], ("item", "create:mechanical_press", 1), ("numismatics:bevel", 1), ["water_wheel"], 6, -1),
         ("mixer", "Mechanischer Mixer", ["Mixer und Becken: so entsteht später Messing."], ("item", "create:mechanical_mixer", 1), ("numismatics:bevel", 1), ["press"], 8, -1),
         ("village", "Ein Dorf besuchen", ["Dörfer sind deine Handelspartner. Jede Region kauft und verkauft andere Waren.",
                                           "Große Dörfer haben einen Ingenieur."], ("structure", "#minecraft:village"), ("numismatics:bevel", 2), ["welcome"], 2, 2),
         ("first_coins", "Erstes Geld", ["Verkaufe Waren an Dorfbewohner oder erfülle einen Auftrag am Auftragsbrett.",
-                                        "Hast du eine Bevel-Münze verdient, ist der Anfang gemacht."], ("item", "numismatics:bevel", 1), ("numismatics:bevel", 1), ["village"], 4, 2),
+                                        "Sobald du eine Spur-Münze verdient hast, ist der Anfang gemacht."], ("item", "numismatics:spur", 1), ("numismatics:bevel", 1), ["village"], 4, 2),
         ("blueprint", "Der Messing-Bauplan", ["Der Ingenieur in großen Dörfern verkauft den Messing-Bauplan.",
-                                              "Mit ihm baust du Messinghände: Deployer, Mechanische Arme und mehr.",
-                                              "Der Bauplan wird beim Craften nicht verbraucht."], ("item", "kubejs:brass_blueprint", 1), ("numismatics:sprocket", 2), ["first_coins", "mixer"], 10, 1),
+                                              "Mit ihm baust du Messinghände: Einsatzgeräte, Mechanische Arme und mehr.",
+                                              "Am Werktisch wird der Bauplan nicht verbraucht. Mechanische Handwerkseinheiten können dieses Rezept nicht nutzen."], ("item", "kubejs:brass_blueprint", 1), ("numismatics:sprocket", 2), ["first_coins", "mixer"], 10, 1),
     ]),
     ("brass", "Messing & Mechanik", "create:brass_ingot", [
         ("brass", "Messing", ["Kupfer und Zink im beheizten Mixer ergeben Messing."], ("item", "create:brass_ingot", 16), ("numismatics:bevel", 2), [], 0, 0),
         ("hand", "Messinghand", ["Die Messinghand braucht den Bauplan vom Ingenieur."], ("item", "create:brass_hand", 1), ("numismatics:bevel", 2), ["brass"], 2, 0),
-        ("deployer", "Deployer", ["Deployer benutzen Werkzeuge und Items wie ein Spieler."], ("item", "create:deployer", 1), ("numismatics:bevel", 1), ["hand"], 4, -1),
+        ("deployer", "Einsatzgerät", ["Einsatzgeräte benutzen Werkzeuge und Items wie ein Spieler."], ("item", "create:deployer", 1), ("numismatics:bevel", 1), ["hand"], 4, -1),
         ("arm", "Mechanischer Arm", ["Arme sortieren und verteilen Items zwischen Maschinen."], ("item", "create:mechanical_arm", 1), ("numismatics:bevel", 2), ["hand"], 4, 1),
-        ("precision", "Präzisionsmechanismus", ["Fließbandfertigung: der Präzisionsmechanismus entsteht in mehreren Schritten."], ("item", "create:precision_mechanism", 1), ("numismatics:sprocket", 2), ["deployer"], 6, -1),
-        ("crafter", "Mechanische Crafter", ["Crafter bauen große Rezepte automatisch."], ("item", "create:mechanical_crafter", 4), ("numismatics:sprocket", 1), ["arm"], 6, 1),
+        ("precision", "Präzisionsgetriebe", ["Fließbandfertigung: das Präzisionsgetriebe entsteht in mehreren Schritten."], ("item", "create:precision_mechanism", 1), ("numismatics:sprocket", 2), ["deployer"], 6, -1),
+        ("crafter", "Mechanische Handwerkseinheiten", ["Handwerkseinheiten bauen große Rezepte automatisch."], ("item", "create:mechanical_crafter", 4), ("numismatics:sprocket", 1), ["arm"], 6, 1),
         ("steam", "Dampfkraft", ["Eine Dampfmaschine liefert richtig viel Drehkraft."], ("item", "create:steam_engine", 1), ("numismatics:sprocket", 2), ["precision", "crafter"], 8, 0),
         ("seal", "Das Eisenbahnsiegel", ["Eisenbahnsiegel findest du in Truhen mittlerer und schwerer Dungeons.",
-                                         "Jedes Zug-Steuerpult verbraucht ein Siegel."], ("item", "kubejs:rail_seal", 1), ("numismatics:cog", 1), ["steam"], 10, 0),
+                                         "Jede Zugsteuerung verbraucht ein Siegel."], ("item", "kubejs:rail_seal", 1), ("numismatics:cog", 1), ["steam"], 10, 0),
     ]),
     ("trains", "Züge & Logistik", "create:controls", [
-        ("track", "Schienen", ["Verbinde deine Basis mit den Dörfern."], ("item", "create:track", 64), ("numismatics:bevel", 1), [], 0, 0),
-        ("station", "Bahnhof", ["Ein Bahnhof ist Start und Ziel deiner Züge."], ("item", "create:track_station", 1), ("numismatics:sprocket", 1), ["track"], 2, 0),
-        ("controls", "Zug-Steuerpult", ["Das Steuerpult verbraucht ein Eisenbahnsiegel."], ("item", "create:controls", 1), ("numismatics:sprocket", 2), ["station"], 4, 0),
+        ("track", "Gleise", ["Verbinde deine Basis mit den Dörfern."], ("item", "create:track", 64), ("numismatics:bevel", 1), [], 0, 0),
+        ("station", "Bahnhof", ["Ein Bahnhof ist Start und Ziel deiner Züge.", "Für zwei Bahnhöfe brauchst du ein Präzisionslager vom Ingenieur."], ("item", "create:track_station", 1), ("numismatics:sprocket", 1), ["track"], 2, 0),
+        ("controls", "Zugsteuerung", ["Die Zugsteuerung verbraucht ein Eisenbahnsiegel."], ("item", "create:controls", 1), ("numismatics:sprocket", 2), ["station"], 4, 0),
         ("first_ride", "Die erste Fahrt", ["Baue einen Zug und fahre mit ihm zu einem Dorf."], ("checkmark",), ("numismatics:cog", 1), ["controls"], 6, 0),
         ("schedule", "Fahrplan", ["Mit Fahrplänen fahren Züge von allein."], ("item", "create:schedule", 1), ("numismatics:sprocket", 1), ["first_ride"], 8, -1),
         ("signal", "Signale", ["Signale verhindern Zusammenstöße auf gemeinsamen Strecken."], ("item", "create:track_signal", 2), ("numismatics:bevel", 1), ["first_ride"], 8, 1),
-        ("packager", "Paket-Logistik", ["Verpacker und Lagerbestands-Ticker verschicken Waren automatisch."], ("item", "create:packager", 1), ("numismatics:sprocket", 1), ["schedule"], 10, -1),
+        ("packager", "Paket-Logistik", ["Verpacker und Lagerticker verschicken Waren automatisch."], ("item", "create:packager", 1), ("numismatics:sprocket", 1), ["schedule"], 10, -1),
         ("trade_route", "Fernhandel", ["Kaufe Waren dort, wo sie billig sind, und verkaufe sie in einer Region, die sie braucht."], ("checkmark",), ("numismatics:cog", 1), ["signal"], 10, 1),
-        ("lich", "Der Nachtlich", ["In kalten Regionen stehen Lich-Türme. Seelensterne von Untoten zeigen den Weg.",
+        ("lich", "Der Nacht-Lich", ["In kalten Regionen stehen Lich-Türme. Seelensterne von Untoten zeigen den Weg.",
                                    "Seine Beute ergibt den Himmelskompass, den Schlüssel zur Luftfahrt."], ("kill", "bosses_of_mass_destruction:lich"), ("numismatics:cog", 1), ["packager", "trade_route"], 12, 0),
     ]),
 ]
@@ -92,6 +92,8 @@ def build():
     chapters = {}
     for order, (key, title, icon, quests) in enumerate(CHAPTERS):
         cid = qid(f"chapter:{key}")
+        assert cid not in ids, f"duplicate chapter id {cid}"
+        ids.add(cid)
         lang[f"chapter.{cid}.title"] = title
         qobjs = []
         for (qkey, qtitle, desc, task, reward, deps, x, y) in quests:
@@ -100,6 +102,8 @@ def build():
             assert q not in ids, f"duplicate id {q}"
             ids.add(q)
             tid, rid = qid(full + ":task"), qid(full + ":reward")
+            assert tid not in ids and rid not in ids, f"duplicate id in {full}"
+            ids.update((tid, rid))
             if task[0] == "item":
                 t = {"id": tid, "type": "item", "item": {"id": task[1], "count": 1}, "count": f"{task[2]}L"}
             elif task[0] == "structure":
@@ -133,13 +137,13 @@ def main():
     data = {"version": 13, "default_reward_team": False, "default_consume_items": False,
             "default_autoclaim_rewards": "disabled", "fallback_locale": "de_de", "progression_mode": "linear",
             "icon": {"id": "create:cogwheel", "count": 1}}
-    (OUT / "data.snbt").write_text(snbt(data) + "\n", encoding="utf-8")
-    (OUT / "chapter_groups.snbt").write_text(snbt({"chapter_groups": []}) + "\n", encoding="utf-8")
+    (OUT / "data.snbt").write_text(snbt(data) + "\n", encoding="utf-8", newline="\n")
+    (OUT / "chapter_groups.snbt").write_text(snbt({"chapter_groups": []}) + "\n", encoding="utf-8", newline="\n")
     for old in (OUT / "chapters").glob("*.snbt"):
         old.unlink()
     for key, chapter in chapters.items():
-        (OUT / "chapters" / f"{key}.snbt").write_text(snbt(chapter) + "\n", encoding="utf-8")
-    (OUT / "lang" / "de_de.snbt").write_text(snbt(lang) + "\n", encoding="utf-8")
+        (OUT / "chapters" / f"{key}.snbt").write_text(snbt(chapter) + "\n", encoding="utf-8", newline="\n")
+    (OUT / "lang" / "de_de.snbt").write_text(snbt(lang) + "\n", encoding="utf-8", newline="\n")
     quests = sum(len(c["quests"]) for c in chapters.values())
     print(f"{len(chapters)} chapters, {quests} quests, {coins_total} spurs of coin rewards per player")
 

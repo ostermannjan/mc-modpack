@@ -18,27 +18,27 @@ hash = "22c853a3f350aab8f915bcf3cfd5e8723b28afc1b7220f8ac889a7eda8795d3c"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
+hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/arrival.snbt"
-hash = "25a47d3a7f339599714b43f7ec19ae4cf178da6878d816071e0520034ee194c2"
+hash = "888770cacf067b5c218779d0892377bc4502687ca0d1641015c76e2e084d0c46"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass.snbt"
-hash = "92d507e56aa45df27d1136ffbcd688f9219d309f4ce305a0b29f75a90e0a5417"
+hash = "b251ef051fdc79de5f6504fde6e19a5217d25b659fbcbcb0bb62a60e95263813"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trains.snbt"
-hash = "b5a070d47bcd28b0a01031df703abd9d89c0aec9b270f0a83b27d0c984f86da4"
+hash = "08e86bdbf27bea35a8df833d50413fb86e817e21ebe406b0d2335c71d646194f"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "0c39eff6daed64f564a503f2760c4f29a4bcfcffaeecdb5035b88f27482e7ee2"
+hash = "fc6ed2be3c5bc6120d51b66feb2f74c1cb2ecd26b06691e99829c6722a827153"
 
 [[files]]
 file = "config/ftbquests/quests/lang/de_de.snbt"
-hash = "8eaf874205048544ed58a5ffec3edea6e757e673e0974450ec22938c5d7439f5"
+hash = "16fd1f402afdfe3e05845066de19c5e79c364a607333c936bdc24fb4e56203e5"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
@@ -70,7 +70,7 @@ hash = "6090be028ddac957d9b28265d3a8319445babcbbf33ebe5b8f3b112c2c60d1aa"
 
 [[files]]
 file = "config/visiting-villagers-common.toml"
-hash = "117851b1f833246bd64df16fd93654a83ca2176d8dd729b2d0418c6b04d049d9"
+hash = "fed0ab5cbbad0ce549801295a4ef32e5eeb05975e09bb4f7a565e9cfa464f501"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/de_de.json"
@@ -126,7 +126,7 @@ hash = "5d221cbc9012aa19a880cb39a4e508b8077d4bb6c92a6b38752ccc8f1be05845"
 
 [[files]]
 file = "kubejs/data/bosses_of_mass_destruction/tags/worldgen/biome/has_structure/lich_tower.json"
-hash = "99ced860e4a5182e7d4f1c49bf1fda19d41adfb450a643cb4803488f50cc5b4c"
+hash = "59a91022afd816a9c55c6a62b969091c99c3ec30bf3500cda710ca837d4ff423"
 
 [[files]]
 file = "kubejs/data/modpack/bounty_pools/modpack/_all_objs.json"
@@ -170,11 +170,11 @@ hash = "b412605c5828bb8d3a5020cf91806f1e545338fddc2d2488b408afa22b55ba4a"
 
 [[files]]
 file = "kubejs/server_scripts/progression/gates.js"
-hash = "da4f66c09b0e23aeec85844eb8d04d344470da59a41b1361c760fa7899b5817b"
+hash = "9bbc314e6875c2cf218652c697e16fc18a3254893d215529bef0e829ea78499f"
 
 [[files]]
 file = "kubejs/server_scripts/progression/loot.js"
-hash = "d4f829c163ca89b531cb6d46365812b3f9ebf243bc595a2b89bb316c2600855d"
+hash = "495ac645d22ff1a01a0a36124f52f5161565cb23adcd1dcde2d97fbc44dce54d"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/breeding.js"
