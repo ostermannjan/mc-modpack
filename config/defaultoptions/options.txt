@@ -1,0 +1,1 @@
+resourcePacks:["vanilla","mod_resources","file/FreshAnimations_v1.11.2_1.20+.zip","file/VT villager variations for Fresh Animations [1.1.1].zip","file/§a§lVocal Villagers §r§71.5.zip"]

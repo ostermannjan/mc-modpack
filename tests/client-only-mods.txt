@@ -7,3 +7,12 @@ immediatelyfast
 irisflw
 fusion
 sablexaeromaps
+entity_texture_features
+entity_model_features
+subtle_effects
+ambientsounds
+creativecore
+defaultoptions
+areas
+fzzy_config
+balm

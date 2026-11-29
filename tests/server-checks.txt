@@ -74,3 +74,9 @@ forceload add 8920 8920 9080 9080 => to be force loaded @300
 place structure ctov:small/village_taiga 9000 0 9000 => Generated structure @300
 modpack be bountiful:bountyboard 9000 9000 120 => present
 @file config/guardvillagers-common.toml => "Profession Whitelist for guard conversion" = []
+@file config/visiting-villagers-common.toml => babySpawnPercentage = 0
+@file config/serilum/villagernames/customnames.txt => Anton,Berta
+@file config/serilum/randomvillagenames.json => Eichenrode
+@file kubejs/data/bettercaravans/caravan_trades/default.json => numismatics:spur
+summon visitingvillagers:wandering_visitor 20 300 8 {NoAI:1b,Tags:["t_visitor"]} => Summoned
+modpack offers @e[tag=t_visitor,limit=1] => all-coins

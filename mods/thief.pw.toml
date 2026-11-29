@@ -1,0 +1,13 @@
+name = "Thief"
+filename = "thief-neoforge-1.21.1-1.2.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dGtSkt4t/versions/ktolTeGZ/thief-neoforge-1.21.1-1.2.7.jar"
+hash-format = "sha512"
+hash = "7a78d8cef08cd4f62cadbb2d4cb3b843c9a30197197086817d18ce72709f691257e251f5a10c875d28c25e97aaa3c3e1b043e4f519d4fba3e92e418008e81d31"
+
+[update]
+[update.modrinth]
+mod-id = "dGtSkt4t"
+version = "ktolTeGZ"

@@ -106,3 +106,11 @@ morejs
 bountiful
 kambrik
 guardvillagers
+# Village life
+thief
+visitingvillagers
+bettercaravans
+villagernames
+randomvillagenames
+smarterfarmers
+collective

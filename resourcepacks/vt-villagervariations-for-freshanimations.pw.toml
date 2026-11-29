@@ -1,0 +1,13 @@
+name = "VT villager variations for Fresh Animations"
+filename = "VT villager variations for Fresh Animations [1.1.1].zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kUgq96Lb/versions/RmfaxlLf/VT%20villager%20variations%20for%20Fresh%20Animations%20%5B1.1.1%5D.zip"
+hash-format = "sha512"
+hash = "56563a4203c22b254023c403c13319a3edada4fcca99d4ef6dfb153556f6f2b299ad38e093a83e1b88ead10a3d009310fd3d8347bc85c3e310dc8aff3f079e36"
+
+[update]
+[update.modrinth]
+mod-id = "kUgq96Lb"
+version = "RmfaxlLf"

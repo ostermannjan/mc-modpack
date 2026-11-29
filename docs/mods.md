@@ -124,3 +124,20 @@ Known harmless log noise: optional-compat loot tables/recipes for absent mods (C
 | Bountiful (+ Kambrik), beta | mr `bountiful`, `kambrik` | both | Bounty boards in every CTOV village; Create objectives; coin filler rewards (`config/bountiful/bountiful.json`) | fixed |
 | Guard Villagers | mr `guard-villagers` | both | Village guards; player conversion of villagers disabled (no breeding = villagers are irreplaceable) | fixed |
 | Wares, Guard Villagers (kev's fork) | – | – | Spec candidates | dropped: Wares has no 1.21.1 build; kev's fork is Fabric-only |
+
+## Village life (owner-approved 2026-11-29)
+
+| Mod | Source | Side | Why | Status |
+|---|---|---|---|---|
+| Fresh Animations + ETF + EMF | mr `fresh-animations` (RP), `entitytexturefeatures`, `entity-model-features` | client | Animated mobs: villagers blink, look at you, gesture | approved |
+| VT Villager Variations for FA | mr `vt-villagervariations-for-freshanimations` (RP) | client | Varied villager faces and skin tones | approved |
+| Vocal Villagers | mr `vvi` (RP) | client | 43 extra villager voice lines and work sounds | approved |
+| Default Options (+ Balm) | mr `default-options` | client | Enables the three packs on first launch (`config/defaultoptions/options.txt`); players can turn them off | approved |
+| Villager Names (+ Collective) | mr `villager-names-serilum` | both | Named villagers; German name list in `config/serilum/villagernames/customnames.txt` | approved |
+| Random Village Names (+ Areas, client) | mr `random-village-names`, `areas` | both / client | Named villages with signs; German names, Collective names off | approved |
+| Subtle Effects (+ Fzzy Config) | mr `subtle-effects` | client | Snoring villagers, sparks, smoke | approved |
+| AmbientSounds (+ CreativeCore) | mr `ambientsounds` | client | Biome/time/weather ambience | approved |
+| Smarter Farmers | mr `smarter-farmers-farmers-replant` | both | Farmers replant correctly, use modded crops | approved |
+| Thief | mr `thief` | both | Villagers notice theft inside villages; reputation; coins accepted as gifts | approved |
+| Visiting Villagers | mr `visiting-villagers` | both | Day visitors and travelling biome traders (coin-priced via MoreJS); baby visitors off | approved |
+| Better Caravans | mr `better-caravans` | both | Caravans between villages; trades converted to coins in `kubejs/data/bettercaravans/caravan_trades/default.json` (loot still lists worthless emeralds) | approved |

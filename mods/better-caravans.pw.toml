@@ -1,0 +1,13 @@
+name = "Better Caravans"
+filename = "bettercaravans-neoforge-1.21.1-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AfYuWICz/versions/3ejsvb4j/bettercaravans-neoforge-1.21.1-1.3.0.jar"
+hash-format = "sha512"
+hash = "102291902bf69f03c338800c7155081357548eee3cac6e1cd976cb198a2c8c941ae5d7ba3f1cec72e0c5d481e5657e3bdf139396d6db051a332e0c82fef23df4"
+
+[update]
+[update.modrinth]
+mod-id = "AfYuWICz"
+version = "3ejsvb4j"
