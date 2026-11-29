@@ -123,3 +123,4 @@ bosses_of_mass_destruction
 ftbxmodcompat
 cerbons_api
 cloth_config
+chunkpregen

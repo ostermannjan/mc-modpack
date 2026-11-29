@@ -48,6 +48,16 @@ function Get-ModIds([string]$ModsDir) {
     @($ids)
 }
 
+# Deploy plan for a remote folder that should mirror a local one: remote files missing
+# locally are deleted, local files missing remotely are uploaded (mod jar names carry versions).
+function Get-DeployPlan([string[]]$Local, [string[]]$Remote) {
+    $Local = @($Local | Where-Object { $_ }); $Remote = @($Remote | Where-Object { $_ })
+    @{
+        Delete = @($Remote | Where-Object { $Local -notcontains $_ } | Sort-Object)
+        Upload = @($Local | Where-Object { $Remote -notcontains $_ } | Sort-Object)
+    }
+}
+
 function Test-ModSet([string[]]$Installed, [string]$ExpectedFile, [string]$ForbiddenFile) {
     $failures = @()
     foreach ($id in Read-Lines $ExpectedFile) {

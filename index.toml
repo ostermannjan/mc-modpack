@@ -3,6 +3,7 @@ hash-format = "sha256"
 [[files]]
 file = "config/DistantHorizons.toml"
 hash = "b951070a7388faf44247825b5c13a19404056b41435db86e0b556b8424530bd4"
+preserve = true
 
 [[files]]
 file = "config/bountiful/bountiful.json"
@@ -47,6 +48,7 @@ hash = "13891eceb70a76cf3e10c86bacad0d8232a04c4b1db6c090dd782f8522835a1f"
 [[files]]
 file = "config/iris.properties"
 hash = "9ca6d9dbf151825728377b87a41e25f2c5e7f9438163e5096a450f84ecee7f52"
+preserve = true
 
 [[files]]
 file = "config/naturalist-server.toml"
@@ -274,8 +276,18 @@ hash = "22d9510588b081cf9905f6549d24bc11012aa8d9c7d38a8619ab9db5ccb7b9a8"
 metafile = true
 
 [[files]]
+file = "mods/carbon-config.pw.toml"
+hash = "d2a40b751537220f5a061c1082be0737201d46f1145f9d873609510dc65b3954"
+metafile = true
+
+[[files]]
 file = "mods/cerbons-api.pw.toml"
 hash = "479dab388743fb59d3399d2d87a0a7dc0819a4184b74f734fa9cc1eecdd6f6f6"
+metafile = true
+
+[[files]]
+file = "mods/chunkpregenerator.pw.toml"
+hash = "aa8d485239987fe3d3c8e0f19d3016541aac1858c51ec3dad10eca1b224699bf"
 metafile = true
 
 [[files]]
@@ -595,7 +607,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+hash = "b11b108db94486152457fef8ae05699963324e3132e03211f160928857c8a338"
 metafile = true
 
 [[files]]

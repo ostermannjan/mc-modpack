@@ -128,3 +128,6 @@ modpack inputs modpack:track_station => kubejs:precision_bearing
 execute in minecraft:the_end positioned 0 64 0 run modpack locatefar bosses_of_mass_destruction:lich_tower => locatefar: none @300
 @file config/visiting-villagers-common.toml => minVillagersForSpawn = 10
 modpack loot betterjungletemples:archaeology/emerald 50 kubejs:rail_seal => absent
+@file server.properties => allow-flight=true
+pregen => Pregen DO THE THING
+pregen start gen radius smoke SQUARE 0 0 2 => Starting Task [smoke] @120

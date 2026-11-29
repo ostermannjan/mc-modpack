@@ -1,0 +1,13 @@
+name = "Carbon Config"
+filename = "CarbonConfig-Neoforge-1.21.1-2.0.3.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "341252a8a57211cf62488d0e24ae2f10ce3bc2e6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9531034
+project-id = 898104

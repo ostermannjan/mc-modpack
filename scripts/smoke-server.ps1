@@ -72,6 +72,8 @@ try {
 
     Set-Content (Join-Path $serverDir 'eula.txt') 'eula=true' -Encoding ascii
     Copy-Item (Join-Path $repo 'server/server.properties') (Join-Path $serverDir 'server.properties') -Force
+    # Production template plus a fixed seed, so locate checks are reproducible.
+    Add-Content (Join-Path $serverDir 'server.properties') 'level-seed=1234567890' -Encoding ascii
     Set-Content (Join-Path $serverDir 'user_jvm_args.txt') '-Xmx12G' -Encoding ascii
     Remove-Item (Join-Path $serverDir 'world') -Recurse -Force -ErrorAction SilentlyContinue
 
