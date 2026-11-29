@@ -7,6 +7,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'modpack-lib.ps1')
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $repo = Split-Path -Parent $PSScriptRoot
@@ -42,6 +43,5 @@ $pack = @{ formatVersion = 1; components = @(
 Set-Content (Join-Path $stage 'mmc-pack.json') ($pack | ConvertTo-Json -Depth 4) -Encoding ascii
 
 $zip = Join-Path $exports "$Name.zip"
-Remove-Item $zip -ErrorAction SilentlyContinue
-Compress-Archive -Path (Join-Path $stage '*') -DestinationPath $zip
+New-Zip $stage $zip
 Write-Host "PASS: Prism instance -> $zip (pack URL $PackUrl, NeoForge $neoVersion)"

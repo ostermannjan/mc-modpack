@@ -53,6 +53,15 @@ modId = 'zap'
     $fails = @(Test-ModSet @('foo', 'qux') $null $listFile)
     if (($fails -join ';') -ne 'forbidden mod foo') { throw "Test-ModSet forbidden check returned '$($fails -join ';')'" }
 
+    # New-Zip: nested entries use '/' separators.
+    $zipDir = Join-Path $dir 'zipme'
+    New-Item -ItemType Directory -Force -Path (Join-Path $zipDir 'minecraft') | Out-Null
+    Set-Content (Join-Path $zipDir 'minecraft/a.txt') 'a' -Encoding ascii
+    New-Zip $zipDir (Join-Path $dir 'out.zip')
+    $zip = [System.IO.Compression.ZipFile]::OpenRead((Join-Path $dir 'out.zip'))
+    $entries = ($zip.Entries | ForEach-Object { $_.FullName }) -join ','; $zip.Dispose()
+    if ($entries -ne 'minecraft/a.txt') { throw "New-Zip entries were '$entries'" }
+
     Write-Host 'PASS: modpack-lib self-check'
 } finally {
     Remove-Item $dir -Recurse -Force

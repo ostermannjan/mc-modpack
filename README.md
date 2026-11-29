@@ -34,6 +34,9 @@ quest coins per player (rewards are per player).
 powershell -File tests/modpack-lib.Tests.ps1     # helper self-check
 powershell -File scripts/smoke-server.ps1        # server: install, boot fresh world (-Xmx12G), run checks
 python -I tests/scan_structure_merchants.py      # after a smoke run: no structure merchant without preset offers
+powershell -File tests/deploy-plan.Tests.ps1     # deploy plan self-check
+powershell -ExecutionPolicy Bypass -File scripts/build-server.ps1   # server file set (exports/server, exports/server.zip)
+powershell -ExecutionPolicy Bypass -File tests/deploy-ftp.Tests.ps1 # after build-server: deploy against a local FTP server (pip install pyftpdlib)
 ```
 
 `smoke-server.ps1 -ChecksFile <file>` runs a custom check list (handy while iterating).

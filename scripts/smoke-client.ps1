@@ -2,9 +2,12 @@
 # running smoke server and passes when the server log shows the player joining.
 # Prerequisites: Prism started once with a Microsoft account signed in, and
 # `scripts/smoke-server.ps1 -KeepRunning` running in another shell.
+# -FromZip: import an exported instance zip (scripts/export-instance.ps1) instead of building one,
+# e.g. -FromZip 'exports/Create Modpack.zip' -Instance create-modpack-release to test the release.
 param(
     [int]$TimeoutSec = 1200,
-    [string]$Instance = 'create-modpack-dev'
+    [string]$Instance = 'create-modpack-dev',
+    [string]$FromZip = ''
 )
 
 $ErrorActionPreference = 'Stop'
@@ -43,6 +46,10 @@ if (-not (Test-Path $instDir)) {
     # on folder creation and skips a half-written instance for good.
     $buildDir = Join-Path $dataDir "build-$Instance"
     Remove-Item $buildDir -Recurse -Force -ErrorAction SilentlyContinue
+    if ($FromZip) { Expand-Archive (Resolve-Path $FromZip) $buildDir; Move-Item $buildDir $instDir }
+}
+if (-not (Test-Path $instDir)) {
+    $buildDir = Join-Path $dataDir "build-$Instance"
     New-Item -ItemType Directory -Force -Path (Join-Path $buildDir 'minecraft') | Out-Null
     Copy-Item (Join-Path $run 'cache\packwiz-installer-bootstrap.jar') (Join-Path $buildDir 'minecraft')
     $cfg = @(

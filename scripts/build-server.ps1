@@ -46,7 +46,9 @@ try {
 
     Copy-Item (Join-Path $repo 'server/server.properties') (Join-Path $out 'server.properties')
     # The shared server CPU also runs the game tick: cap Distant Horizons' worker threads there.
-    Add-Content (Join-Path $out 'config/DistantHorizons.toml') "`n[common.multiThreading]`n`tnumberOfThreads = 4" -Encoding utf8
+    $dhConfig = Join-Path $out 'config/DistantHorizons.toml'
+    if ((Get-Content $dhConfig -Raw) -match '\[common\.multiThreading\]') { throw 'DistantHorizons.toml already has [common.multiThreading]: set numberOfThreads there' }
+    Add-Content $dhConfig "`n[common.multiThreading]`n`tnumberOfThreads = 4" -Encoding utf8
 
     # Self-check: the set must carry the whole server mod list and no client-only mods.
     $ids = Get-ModIds (Join-Path $out 'mods')
@@ -55,8 +57,7 @@ try {
     if ($fails.Count) { $fails | ForEach-Object { Write-Host "FAIL: $_" }; exit 1 }
 
     $zip = Join-Path $exports 'server.zip'
-    Remove-Item $zip -ErrorAction SilentlyContinue
-    Compress-Archive -Path (Join-Path $out '*') -DestinationPath $zip
+    New-Zip $out $zip
     $mb = [math]::Round((Get-Item $zip).Length / 1MB, 1)
     Write-Host "PASS: server set built ($($ids.Count) mod ids, $mb MB) -> exports/server, exports/server.zip"
 } finally {

@@ -58,6 +58,20 @@ function Get-DeployPlan([string[]]$Local, [string[]]$Remote) {
     }
 }
 
+# Zips a folder's contents with '/' entry names (Compress-Archive in PowerShell 5.1 writes '\',
+# which Linux/macOS unzip and Prism there treat as part of the file name).
+function New-Zip([string]$Dir, [string]$Zip) {
+    Remove-Item $Zip -ErrorAction SilentlyContinue
+    $root = (Resolve-Path $Dir).Path.TrimEnd('\') + '\'
+    $archive = [System.IO.Compression.ZipFile]::Open($Zip, 'Create')
+    try {
+        foreach ($file in Get-ChildItem $Dir -Recurse -File) {
+            $entry = $file.FullName.Substring($root.Length).Replace('\', '/')
+            [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $file.FullName, $entry) | Out-Null
+        }
+    } finally { $archive.Dispose() }
+}
+
 function Test-ModSet([string[]]$Installed, [string]$ExpectedFile, [string]$ForbiddenFile) {
     $failures = @()
     foreach ($id in Read-Lines $ExpectedFile) {

@@ -12,6 +12,7 @@ All commands run in PowerShell in this repository unless they are marked as cons
    `-Xms12G -Xmx14G` (leave ~2 GB for the system).
 3. **Clean slate.** Stop the server. Panel → Files: delete the old `world`, `mods`, `config`,
    `kubejs` and `defaultconfigs` folders (the backup from step 1 keeps the old world safe).
+   Keep `server.properties`: the deploy takes the panel's port and IP settings from it.
 4. **Build the server files** (the pack URL is the public GitHub `pack.toml`):
    ```powershell
    powershell -ExecutionPolicy Bypass -File scripts/build-server.ps1 -PackUrl https://raw.githubusercontent.com/ostermannjan/mc-modpack/main/pack.toml
@@ -21,9 +22,12 @@ All commands run in PowerShell in this repository unless they are marked as cons
    powershell -ExecutionPolicy Bypass -File scripts/deploy-dathost.ps1 -FtpHost <host> -FtpUser <user> -FtpPort <port> -DryRun
    powershell -ExecutionPolicy Bypass -File scripts/deploy-dathost.ps1 -FtpHost <host> -FtpUser <user> -FtpPort <port>
    ```
-   The script asks for the FTP password and never stores it.
+   The script asks for the FTP password and never stores it. It only talks FTP over TLS (FTPS);
+   if it stops with an SSL/TLS error, check the FTP settings in the panel. An interrupted deploy
+   is repaired by running it again.
 6. **First start.** Start the server; wait for `Done (` in the console (first boot takes a few
-   minutes). Then make yourself operator: console `op <your name>`.
+   minutes). The whitelist is on from the start, so add yourself and make yourself operator:
+   console `whitelist add <your name>`, then `op <your name>`.
 7. **Pre-generate the world** (console). 188 chunks ≈ 3000 blocks around spawn; runs for hours,
    players can already play meanwhile:
    ```
@@ -32,7 +36,7 @@ All commands run in PowerShell in this repository unless they are marked as cons
    Progress: the task prints status lines; `pregen` alone shows the documentation link.
    Distant Horizons builds its far-terrain data on its own as players explore.
 8. **Group setup** (console / chat):
-   - Whitelist: `whitelist on`, then `whitelist add <name>` for every player.
+   - Whitelist: `whitelist add <name>` for every player (the whitelist itself is already on).
    - One party for the whole group, so quests are shared and claims can be shared:
      the owner runs `/ftbteams party create <name>` in chat, then invites everyone
      (`/ftbteams party invite <player>`); players accept with the chat link.
@@ -49,8 +53,10 @@ automatically. Shaders are off by default (Options → Video → Shader Packs).
 1. Change the pack, run the tests (`README.md`), commit and push to `main` (players update on
    their next launch).
 2. Stop the server, rebuild and deploy (steps 4–5 above), start the server.
-   The deploy removes mod jars that left the pack and uploads new versions; config and
-   KubeJS files are overwritten.
+   The deploy removes mod jars and files that left the pack (e.g. a deleted KubeJS script) and
+   uploads new versions; config and KubeJS files are overwritten. Files the server created itself,
+   the world and the whitelist stay. `server.properties` comes from `server/server.properties`
+   plus the panel's port and IP keys.
 
 ## Good to know
 
