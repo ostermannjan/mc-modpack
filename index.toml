@@ -17,6 +17,30 @@ file = "config/friendsandfoes.json"
 hash = "22c853a3f350aab8f915bcf3cfd5e8723b28afc1b7220f8ac889a7eda8795d3c"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/arrival.snbt"
+hash = "25a47d3a7f339599714b43f7ec19ae4cf178da6878d816071e0520034ee194c2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/brass.snbt"
+hash = "92d507e56aa45df27d1136ffbcd688f9219d309f4ce305a0b29f75a90e0a5417"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/trains.snbt"
+hash = "b5a070d47bcd28b0a01031df703abd9d89c0aec9b270f0a83b27d0c984f86da4"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "0c39eff6daed64f564a503f2760c4f29a4bcfcffaeecdb5035b88f27482e7ee2"
+
+[[files]]
+file = "config/ftbquests/quests/lang/de_de.snbt"
+hash = "8eaf874205048544ed58a5ffec3edea6e757e673e0974450ec22938c5d7439f5"
+
+[[files]]
 file = "config/guardvillagers-common.toml"
 hash = "13891eceb70a76cf3e10c86bacad0d8232a04c4b1db6c090dd782f8522835a1f"
 
@@ -130,7 +154,7 @@ hash = "9284f0071290736909889e1f2eebebbe27fca5bc0bba152ee9499e2fdb73c26a"
 
 [[files]]
 file = "kubejs/server_scripts/dev_commands.js"
-hash = "de01283095c4efac4ea4947951dc95c92ebe1b33e475c1ea1857fdc135f49a28"
+hash = "b54c87daf44cf61ce8cb7c6047143aaab07ec7716486f40552045ccb7b755663"
 
 [[files]]
 file = "kubejs/server_scripts/economy/bounties.js"
@@ -143,6 +167,14 @@ hash = "e5b0e0df4477c8b51d1de373ee2f34e12238ac3f80018000b8793a0ff4b9a401"
 [[files]]
 file = "kubejs/server_scripts/progression/bosses.js"
 hash = "b412605c5828bb8d3a5020cf91806f1e545338fddc2d2488b408afa22b55ba4a"
+
+[[files]]
+file = "kubejs/server_scripts/progression/gates.js"
+hash = "da4f66c09b0e23aeec85844eb8d04d344470da59a41b1361c760fa7899b5817b"
+
+[[files]]
+file = "kubejs/server_scripts/progression/loot.js"
+hash = "d4f829c163ca89b531cb6d46365812b3f9ebf243bc595a2b89bb316c2600855d"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/breeding.js"

@@ -6,6 +6,9 @@ const $ResourceKey = Java.loadClass('net.minecraft.resources.ResourceKey')
 const $VillagerType = Java.loadClass('net.minecraft.world.entity.npc.VillagerType')
 const $BlockPos = Java.loadClass('net.minecraft.core.BlockPos')
 const $HolderSet = Java.loadClass('net.minecraft.core.HolderSet')
+const $LootParamsBuilder = Java.loadClass('net.minecraft.world.level.storage.loot.LootParams$Builder')
+const $LootContextParams = Java.loadClass('net.minecraft.world.level.storage.loot.parameters.LootContextParams')
+const $LootContextParamSets = Java.loadClass('net.minecraft.world.level.storage.loot.parameters.LootContextParamSets')
 const $Occupancy = Java.loadClass('net.minecraft.world.entity.ai.village.poi.PoiManager$Occupancy')
 
 ServerEvents.commandRegistry(event => {
@@ -134,6 +137,66 @@ ServerEvents.commandRegistry(event => {
             return say(ctx, `locatefar error: ${e}`)
           }
         })))
+    // modpack recipesfor <item>: every loaded recipe whose result is the item
+    .then(Commands.literal('recipesfor')
+      .then(Commands.argument('item', Arguments.RESOURCE_LOCATION.create(event))
+        .executes(ctx => {
+          try {
+            let item = String(Arguments.RESOURCE_LOCATION.getResult(ctx, 'item'))
+            let access = ctx.source.server.registryAccess(), ids = [], it, holder, result
+            it = ctx.source.server.getRecipeManager().getRecipes().iterator()
+            while (it.hasNext()) {
+              holder = it.next()
+              result = holder.value().getResultItem(access)
+              if (!result.empty && String(result.id) == item) ids.push(String(holder.id()))
+            }
+            return say(ctx, `recipesfor: ${ids.length} ${ids.join(' ')}`)
+          } catch (e) {
+            return say(ctx, `recipesfor error: ${e}`)
+          }
+        })))
+    // modpack inputs <recipe>: distinct items accepted by the recipe's ingredients
+    .then(Commands.literal('inputs')
+      .then(Commands.argument('id', Arguments.RESOURCE_LOCATION.create(event))
+        .executes(ctx => {
+          try {
+            let holder = ctx.source.server.getRecipeManager().byKey(Arguments.RESOURCE_LOCATION.getResult(ctx, 'id'))
+            if (!holder.isPresent()) return say(ctx, 'inputs: no such recipe')
+            // KubeJS exposes an ingredient's matching item ids as itemIds (IngredientKJS).
+            let seen = {}, ings = holder.get().value().getIngredients(), i, it
+            for (i = 0; i < ings.size(); i++) {
+              it = ings.get(i).itemIds.iterator()
+              while (it.hasNext()) seen[String(it.next())] = true
+            }
+            return say(ctx, `inputs: ${Object.keys(seen).sort().join(' ')}`)
+          } catch (e) {
+            return say(ctx, `inputs error: ${e}`)
+          }
+        })))
+    // modpack loot <table> <rolls> <item>: rolls a chest table with fixed seeds, counts hits
+    .then(Commands.literal('loot')
+      .then(Commands.argument('table', Arguments.RESOURCE_LOCATION.create(event))
+        .then(Commands.argument('rolls', Arguments.INTEGER.create(event))
+          .then(Commands.argument('item', Arguments.RESOURCE_LOCATION.create(event))
+            .executes(ctx => {
+              try {
+                let server = ctx.source.server, level = ctx.source.level
+                let item = String(Arguments.RESOURCE_LOCATION.getResult(ctx, 'item'))
+                let rolls = Arguments.INTEGER.getResult(ctx, 'rolls')
+                let table = server.reloadableRegistries().getLootTable(
+                  $ResourceKey.create($Registries.LOOT_TABLE, Arguments.RESOURCE_LOCATION.getResult(ctx, 'table')))
+                let params = new $LootParamsBuilder(level).withParameter($LootContextParams.ORIGIN, ctx.source.position)
+                  .create($LootContextParamSets.CHEST)
+                let hits = 0, i, j, items
+                for (i = 0; i < rolls; i++) {
+                  items = table['getRandomItems(net.minecraft.world.level.storage.loot.LootParams,long)'](params, 1000 + i)
+                  for (j = 0; j < items.size(); j++) if (String(items.get(j).id) == item) { hits++; break }
+                }
+                return say(ctx, `loot: ${item} ${hits}/${rolls} ${hits > 0 ? 'present' : 'absent'}`)
+              } catch (e) {
+                return say(ctx, `loot error: ${e}`)
+              }
+            })))))
     // modpack offers <merchant>: generates the offers and reports whether all are coin-priced
     .then(Commands.literal('offers')
       .then(Commands.argument('target', Arguments.ENTITY.create(event))
