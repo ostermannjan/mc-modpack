@@ -7,7 +7,7 @@ What is in the pack and why: [docs/mods.md](docs/mods.md).
 ## For players
 
 1. Install [Prism Launcher](https://prismlauncher.org/) and sign in with your Microsoft account.
-2. Download `Create Modpack.zip` from the [latest release](https://github.com/ostermannjan/mc-modpack/releases/latest)
+2. Download `Create.Modpack.zip` from the [latest release](https://github.com/ostermannjan/mc-modpack/releases/latest)
    and import it: *Prism → Add Instance → Import → the zip*. Every launch updates the pack from
    `https://raw.githubusercontent.com/ostermannjan/mc-modpack/main/pack.toml`.
 3. Shaders are off by default: *Options → Video Settings → Shader Packs* (Complementary Reimagined or Unbound).
