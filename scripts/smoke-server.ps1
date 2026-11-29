@@ -3,7 +3,8 @@
 # verifies the installed mod set. Exit code 0 = all checks passed.
 param(
     [switch]$KeepRunning,
-    [int]$TimeoutSec = 900
+    [int]$TimeoutSec = 900,
+    [string]$ChecksFile = 'tests/server-checks.txt'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -123,7 +124,7 @@ try {
     Report $booted "server reached 'Done (' within $TimeoutSec s"
 
     if ($booted) {
-        foreach ($check in Read-Lines (Join-Path $repo 'tests/server-checks.txt')) {
+        foreach ($check in Read-Lines (Join-Path $repo $ChecksFile)) {
             $parts = $check -split ' => ', 2
             $target = $parts[0].Trim(); $expected = $parts[1].Trim()
             # Optional per-check timeout suffix: `... => <expected> @<seconds>` (default 60).

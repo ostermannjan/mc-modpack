@@ -68,6 +68,33 @@ ServerEvents.commandRegistry(event => {
                   return say(ctx, `poi error: ${e}`)
                 }
               }))))))
+    // modpack be <block> <x> <z> <radius>: block entities of that block in the area
+    .then(Commands.literal('be')
+      .then(Commands.argument('block', Arguments.RESOURCE_LOCATION.create(event))
+        .then(Commands.argument('x', Arguments.INTEGER.create(event))
+          .then(Commands.argument('z', Arguments.INTEGER.create(event))
+            .then(Commands.argument('radius', Arguments.INTEGER.create(event))
+              .executes(ctx => {
+                try {
+                  let id = String(Arguments.RESOURCE_LOCATION.getResult(ctx, 'block'))
+                  let level = ctx.source.level
+                  let x = Arguments.INTEGER.getResult(ctx, 'x'), z = Arguments.INTEGER.getResult(ctx, 'z')
+                  let r = Arguments.INTEGER.getResult(ctx, 'radius')
+                  let n = 0, cx, cz, it, be
+                  for (cx = (x - r) >> 4; cx <= (x + r) >> 4; cx++) {
+                    for (cz = (z - r) >> 4; cz <= (z + r) >> 4; cz++) {
+                      it = level.getChunk(cx, cz).getBlockEntities().values().iterator()
+                      while (it.hasNext()) {
+                        be = it.next()
+                        if (String($BuiltInRegistries.BLOCK.getKey(be.getBlockState().getBlock())) == id) n++
+                      }
+                    }
+                  }
+                  return say(ctx, `be: ${n} ${n > 0 ? 'present' : 'absent'}`)
+                } catch (e) {
+                  return say(ctx, `be error: ${e}`)
+                }
+              }))))))
     // modpack offers <merchant>: generates the offers and reports whether all are coin-priced
     .then(Commands.literal('offers')
       .then(Commands.argument('target', Arguments.ENTITY.create(event))

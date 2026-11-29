@@ -1,7 +1,8 @@
 // Engineers stay at their workbench (spec 7.4): players must travel to them.
-// Mounting covers boats, minecarts, Create seats and contraptions (all go through
-// Entity.startRiding); the tether covers everything that carries entities without mounting
-// (trains, airships, water, pistons).
+// A server-thread tether dismounts engineers (boats, minecarts, Create seats/contraptions)
+// and returns them to their job site; it also covers carrying without mounting (trains,
+// airships, water, pistons). No EntityMountEvent hook: it can fire during world generation,
+// and KubeJS calls from worldgen threads deadlocked the server.
 const $AnchorRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 const $AnchorMemory = Java.loadClass('net.minecraft.world.entity.ai.memory.MemoryModuleType')
 const $AnchorVillager = Java.loadClass('net.minecraft.world.entity.npc.Villager')
@@ -12,10 +13,6 @@ function isEngineer(entity) {
   return entity instanceof $AnchorVillager &&
     String($AnchorRegistries.VILLAGER_PROFESSION.getKey(entity.getVillagerData().getProfession())) == 'kubejs:engineer'
 }
-
-NativeEvents.onEvent('net.neoforged.neoforge.event.entity.EntityMountEvent', event => {
-  if (event.isMounting() && isEngineer(event.getEntityMounting())) event.setCanceled(true)
-})
 
 NativeEvents.onEvent('net.neoforged.neoforge.event.entity.EntityTravelToDimensionEvent', event => {
   if (isEngineer(event.getEntity())) event.setCanceled(true)
@@ -40,7 +37,9 @@ ServerEvents.tick(event => {
       // KubeJS exposes level.dimension as a ResourceLocation property.
       if (!site.isPresent() || String(site.get().dimension().location()) != String(level.dimension)) continue
       pos = site.get().pos()
-      if (e.distanceToSqr(pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5) > TETHER_RANGE * TETHER_RANGE) {
+      // Dismounted engineers are also put back on the bench, out of the vehicle's reach.
+      if (e.isPassenger() || e.distanceToSqr(pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5) > TETHER_RANGE * TETHER_RANGE) {
+        e.stopRiding()
         e.teleportTo(pos.getX() + 0.5, pos.getY() + 1, pos.getZ() + 0.5)
       }
     }
