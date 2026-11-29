@@ -7,9 +7,12 @@ All commands run in PowerShell in this repository unless they are marked as cons
 ## One-time switch
 
 1. **Back up the old world.** Panel → Backups → download the latest backup of "Die Burg 2025".
-2. **Server type.** Panel → Settings: server type **NeoForge**, version **21.1.268** (or the closest
-   21.1.x offered), Java **21**. Keep the 16 GB plan. If the panel offers JVM arguments, use
-   `-Xms12G -Xmx14G` (leave ~2 GB for the system).
+2. **Server type and settings.** Panel → Mods → Server Type: **NeoForge**, version **1.21.1**,
+   Advanced settings: Modloader version **21.1.268**, Java **21**; confirm with "Only change type"
+   (a reset would also reset the panel settings). Remove any old modpack entry under Mods & Plugins.
+   Panel → Settings: Gameplay → PvP **off**, Allow Flight **on**, Difficulty **Normal**;
+   World → Level Type **Normal**; Whitelist **on**. DatHost rewrites `server.properties` from these
+   panel settings at every start, so change server settings there, not in the file.
 3. **Clean slate.** Stop the server. Panel → Files: delete the old `world`, `mods`, `config`,
    `kubejs` and `defaultconfigs` folders (the backup from step 1 keeps the old world safe).
    Keep `server.properties`: the deploy takes the panel's port and IP settings from it.
