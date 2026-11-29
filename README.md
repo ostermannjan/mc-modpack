@@ -19,6 +19,13 @@ Prerequisites: Java 21, [packwiz](https://packwiz.infra.link/) (`go install gith
   (HTTP/2 to the CurseForge API gets reset), then `packwiz cf add <slug>`. Record every mod in `docs/mods.md`.
 - Check the side of every new mod (`side = "client" | "server" | "both"` in its `.pw.toml`).
 
+### Quests
+
+Quests are generated: edit `scripts/gen_quests.py` (chapters, German texts, rewards), run
+`python -I scripts/gen_quests.py` and commit the generated `config/ftbquests/quests/`. Do not edit
+quests in-game; the editor rewrites the files. The generator refuses more than 1024 spurs of
+quest coins per player (rewards are per player).
+
 ### Tests
 
 ```powershell

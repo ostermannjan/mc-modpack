@@ -1,0 +1,233 @@
+{
+	id: "C2F4863130BC6EB2"
+	filename: "arrival"
+	group: ""
+	order_index: 0
+	icon: {
+		id: "create:cogwheel"
+		count: 1
+	}
+	quests: [
+		{
+			id: "8D9EA4AAB26B3E8D"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "B82FDB5D387DD48B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "A934F08072207193"
+					type: "item"
+					item: {
+						id: "numismatics:cog"
+						count: 2
+					}
+				}
+			]
+		}
+		{
+			id: "4267A4D65A131A23"
+			x: 2.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "8E53194295ADCC95"
+					type: "item"
+					item: {
+						id: "create:andesite_alloy"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "17D2CA5034F5D38D"
+					type: "item"
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+			dependencies: [
+				"8D9EA4AAB26B3E8D"
+			]
+		}
+		{
+			id: "DB77F8D5A3D53647"
+			x: 4.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "549B1F1AD13AC004"
+					type: "item"
+					item: {
+						id: "create:water_wheel"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "A0A732B6407664FD"
+					type: "item"
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+			dependencies: [
+				"4267A4D65A131A23"
+			]
+		}
+		{
+			id: "23AAAC0B595C0347"
+			x: 6.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "D2BCDF92DB122E92"
+					type: "item"
+					item: {
+						id: "create:mechanical_press"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "950CF77544DD06DC"
+					type: "item"
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+			dependencies: [
+				"DB77F8D5A3D53647"
+			]
+		}
+		{
+			id: "9CD0227ECFEEBE78"
+			x: 8.0d
+			y: -1.0d
+			tasks: [
+				{
+					id: "3F22756409BC226E"
+					type: "item"
+					item: {
+						id: "create:mechanical_mixer"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "8A00C492A0DC504E"
+					type: "item"
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+			dependencies: [
+				"23AAAC0B595C0347"
+			]
+		}
+		{
+			id: "FC52CA837D46CEE2"
+			x: 2.0d
+			y: 2.0d
+			tasks: [
+				{
+					id: "309E927973C7650B"
+					type: "structure"
+					structure: "#minecraft:village"
+				}
+			]
+			rewards: [
+				{
+					id: "2B5E8BFD3DF7D17C"
+					type: "item"
+					item: {
+						id: "numismatics:bevel"
+						count: 2
+					}
+				}
+			]
+			dependencies: [
+				"8D9EA4AAB26B3E8D"
+			]
+		}
+		{
+			id: "304EED2C64418B4B"
+			x: 4.0d
+			y: 2.0d
+			tasks: [
+				{
+					id: "A7C194F809EC2DD5"
+					type: "item"
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3B2664D15834114F"
+					type: "item"
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+			dependencies: [
+				"FC52CA837D46CEE2"
+			]
+		}
+		{
+			id: "A1B536E133D908CB"
+			x: 10.0d
+			y: 1.0d
+			tasks: [
+				{
+					id: "8F7E6C67F93A826F"
+					type: "item"
+					item: {
+						id: "kubejs:brass_blueprint"
+						count: 1
+					}
+					count: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "76DD294CC348794A"
+					type: "item"
+					item: {
+						id: "numismatics:sprocket"
+						count: 2
+					}
+				}
+			]
+			dependencies: [
+				"304EED2C64418B4B"
+				"9CD0227ECFEEBE78"
+			]
+		}
+	]
+}

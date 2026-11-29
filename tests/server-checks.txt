@@ -120,3 +120,4 @@ modpack loot nova_structures:chests/dungeon_5 200 kubejs:rail_seal => present
 modpack loot betterdungeons:zombie_dungeon/chests/common 200 kubejs:rail_seal => absent
 modpack loot betterdungeons:zombie_dungeon/chests/common 200 create:andesite_alloy => present
 modpack loot betterstrongholds:chests/armoury 200 kubejs:rail_seal => present
+modpack quests => quests: 3 chapters 25 quests

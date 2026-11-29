@@ -1,0 +1,114 @@
+{
+	chapter.C2F4863130BC6EB2.title: "Ankunft"
+	quest.8D9EA4AAB26B3E8D.title: "Willkommen!"
+	quest.8D9EA4AAB26B3E8D.quest_desc: [
+		"Willkommen auf dem Server!"
+		"Create steht im Mittelpunkt: Maschinen, Züge und später Luftschiffe."
+		"Bezahlt wird überall mit Münzen. Dorfbewohner, Händler und Auftragsbretter nehmen nur Münzen."
+		"Hier ist ein kleines Startgeld."
+	]
+	quest.4267A4D65A131A23.title: "Andesit-Legierung"
+	quest.4267A4D65A131A23.quest_desc: [
+		"Andesit-Legierung ist das Herz der ersten Create-Stufe."
+	]
+	quest.DB77F8D5A3D53647.title: "Erste Drehkraft"
+	quest.DB77F8D5A3D53647.quest_desc: [
+		"Ein Wasserrad liefert die erste Drehkraft für deine Maschinen."
+	]
+	quest.23AAAC0B595C0347.title: "Mechanische Presse"
+	quest.23AAAC0B595C0347.quest_desc: [
+		"Pressen machen aus Barren Bleche."
+	]
+	quest.9CD0227ECFEEBE78.title: "Mechanischer Mixer"
+	quest.9CD0227ECFEEBE78.quest_desc: [
+		"Mixer und Becken: so entsteht später Messing."
+	]
+	quest.FC52CA837D46CEE2.title: "Ein Dorf besuchen"
+	quest.FC52CA837D46CEE2.quest_desc: [
+		"Dörfer sind deine Handelspartner. Jede Region kauft und verkauft andere Waren."
+		"Große Dörfer haben einen Ingenieur."
+	]
+	quest.304EED2C64418B4B.title: "Erstes Geld"
+	quest.304EED2C64418B4B.quest_desc: [
+		"Verkaufe Waren an Dorfbewohner oder erfülle einen Auftrag am Auftragsbrett."
+		"Hast du eine Bevel-Münze verdient, ist der Anfang gemacht."
+	]
+	quest.A1B536E133D908CB.title: "Der Messing-Bauplan"
+	quest.A1B536E133D908CB.quest_desc: [
+		"Der Ingenieur in großen Dörfern verkauft den Messing-Bauplan."
+		"Mit ihm baust du Messinghände: Deployer, Mechanische Arme und mehr."
+		"Der Bauplan wird beim Craften nicht verbraucht."
+	]
+	chapter.A46FBC1CA3008B78.title: "Messing & Mechanik"
+	quest.C3F0DA45B92B6131.title: "Messing"
+	quest.C3F0DA45B92B6131.quest_desc: [
+		"Kupfer und Zink im beheizten Mixer ergeben Messing."
+	]
+	quest.BCAE6284943ECF5B.title: "Messinghand"
+	quest.BCAE6284943ECF5B.quest_desc: [
+		"Die Messinghand braucht den Bauplan vom Ingenieur."
+	]
+	quest.3E76D268ED453099.title: "Deployer"
+	quest.3E76D268ED453099.quest_desc: [
+		"Deployer benutzen Werkzeuge und Items wie ein Spieler."
+	]
+	quest.F6018C2FC49A44B9.title: "Mechanischer Arm"
+	quest.F6018C2FC49A44B9.quest_desc: [
+		"Arme sortieren und verteilen Items zwischen Maschinen."
+	]
+	quest.99D3257E7D3D25DC.title: "Präzisionsmechanismus"
+	quest.99D3257E7D3D25DC.quest_desc: [
+		"Fließbandfertigung: der Präzisionsmechanismus entsteht in mehreren Schritten."
+	]
+	quest.B04879909D29ECE8.title: "Mechanische Crafter"
+	quest.B04879909D29ECE8.quest_desc: [
+		"Crafter bauen große Rezepte automatisch."
+	]
+	quest.D4122C18D49B368C.title: "Dampfkraft"
+	quest.D4122C18D49B368C.quest_desc: [
+		"Eine Dampfmaschine liefert richtig viel Drehkraft."
+	]
+	quest.BE07BFEFD4F7F96B.title: "Das Eisenbahnsiegel"
+	quest.BE07BFEFD4F7F96B.quest_desc: [
+		"Eisenbahnsiegel findest du in Truhen mittlerer und schwerer Dungeons."
+		"Jedes Zug-Steuerpult verbraucht ein Siegel."
+	]
+	chapter.8689FC80C7893CE5.title: "Züge & Logistik"
+	quest.638268D57980FFE1.title: "Schienen"
+	quest.638268D57980FFE1.quest_desc: [
+		"Verbinde deine Basis mit den Dörfern."
+	]
+	quest.5572A1ABA5332BBC.title: "Bahnhof"
+	quest.5572A1ABA5332BBC.quest_desc: [
+		"Ein Bahnhof ist Start und Ziel deiner Züge."
+	]
+	quest.73FB043C13ADB2F7.title: "Zug-Steuerpult"
+	quest.73FB043C13ADB2F7.quest_desc: [
+		"Das Steuerpult verbraucht ein Eisenbahnsiegel."
+	]
+	quest.C08197B02A0E39C1.title: "Die erste Fahrt"
+	quest.C08197B02A0E39C1.quest_desc: [
+		"Baue einen Zug und fahre mit ihm zu einem Dorf."
+	]
+	quest.08436B5CFF82FEB0.title: "Fahrplan"
+	quest.08436B5CFF82FEB0.quest_desc: [
+		"Mit Fahrplänen fahren Züge von allein."
+	]
+	quest.D4C62D4F533B3043.title: "Signale"
+	quest.D4C62D4F533B3043.quest_desc: [
+		"Signale verhindern Zusammenstöße auf gemeinsamen Strecken."
+	]
+	quest.E60443C1B566A6B0.title: "Paket-Logistik"
+	quest.E60443C1B566A6B0.quest_desc: [
+		"Verpacker und Lagerbestands-Ticker verschicken Waren automatisch."
+	]
+	quest.73142618707395C4.title: "Fernhandel"
+	quest.73142618707395C4.quest_desc: [
+		"Kaufe Waren dort, wo sie billig sind, und verkaufe sie in einer Region, die sie braucht."
+	]
+	quest.97CBDF7948FFCB28.title: "Der Nachtlich"
+	quest.97CBDF7948FFCB28.quest_desc: [
+		"In kalten Regionen stehen Lich-Türme. Seelensterne von Untoten zeigen den Weg."
+		"Seine Beute ergibt den Himmelskompass, den Schlüssel zur Luftfahrt."
+	]
+}

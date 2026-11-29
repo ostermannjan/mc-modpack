@@ -197,6 +197,18 @@ ServerEvents.commandRegistry(event => {
                 return say(ctx, `loot error: ${e}`)
               }
             })))))
+    // modpack quests: chapters and quests FTB Quests has loaded on the server
+    .then(Commands.literal('quests')
+      .executes(ctx => {
+        try {
+          let file = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile').INSTANCE
+          let chapters = file.getAllChapters(), quests = 0, i
+          for (i = 0; i < chapters.size(); i++) quests += chapters.get(i).getQuests().size()
+          return say(ctx, `quests: ${chapters.size()} chapters ${quests} quests`)
+        } catch (e) {
+          return say(ctx, `quests error: ${e}`)
+        }
+      }))
     // modpack offers <merchant>: generates the offers and reports whether all are coin-priced
     .then(Commands.literal('offers')
       .then(Commands.argument('target', Arguments.ENTITY.create(event))

@@ -1,0 +1,12 @@
+{
+	version: 13
+	default_reward_team: false
+	default_consume_items: false
+	default_autoclaim_rewards: "disabled"
+	fallback_locale: "de_de"
+	progression_mode: "linear"
+	icon: {
+		id: "create:cogwheel"
+		count: 1
+	}
+}

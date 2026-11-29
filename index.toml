@@ -154,7 +154,7 @@ hash = "9284f0071290736909889e1f2eebebbe27fca5bc0bba152ee9499e2fdb73c26a"
 
 [[files]]
 file = "kubejs/server_scripts/dev_commands.js"
-hash = "b54c87daf44cf61ce8cb7c6047143aaab07ec7716486f40552045ccb7b755663"
+hash = "bcdf76e4c4daad98990543a9786a2e65b19bf8c9deb0347a38ce7cfa913d631e"
 
 [[files]]
 file = "kubejs/server_scripts/economy/bounties.js"
