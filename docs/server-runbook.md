@@ -14,7 +14,7 @@ All commands run in PowerShell in this repository unless they are marked as cons
    `kubejs` and `defaultconfigs` folders (the backup from step 1 keeps the old world safe).
 4. **Build the server files** (the pack URL is the public GitHub `pack.toml`):
    ```powershell
-   powershell -ExecutionPolicy Bypass -File scripts/build-server.ps1 -PackUrl https://raw.githubusercontent.com/<owner>/<repo>/main/pack.toml
+   powershell -ExecutionPolicy Bypass -File scripts/build-server.ps1 -PackUrl https://raw.githubusercontent.com/ostermannjan/mc-modpack/main/pack.toml
    ```
 5. **Deploy.** FTP details are in Panel → Files (host, user, port). Do a dry run first:
    ```powershell
@@ -41,7 +41,7 @@ All commands run in PowerShell in this repository unless they are marked as cons
 ## Players
 
 Players install Prism Launcher, sign in with their Microsoft account and import the instance zip
-from the GitHub release (Prism → Add Instance → Import). Every launch updates the pack
+from the [latest GitHub release](https://github.com/ostermannjan/mc-modpack/releases/latest) (Prism → Add Instance → Import). Every launch updates the pack
 automatically. Shaders are off by default (Options → Video → Shader Packs).
 
 ## Shipping an update
