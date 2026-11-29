@@ -114,3 +114,13 @@ Known harmless log noise: optional-compat loot tables/recipes for absent mods (C
 | Iris & Oculus Flywheel Compat | mr `iris-flw-compat` | client | Create/Aeronautics rendering with shaders | fixed |
 | Distant Horizons 3.3 | mr `distanthorizons` | both | LOD terrain far beyond render distance; server generates and shares LODs | fixed |
 | Complementary Reimagined + Unbound | mr shader packs | client | Two DH-compatible shader packs, shaders off by default | fixed |
+
+## Economy (M2)
+
+| Mod | Source | Side | Why | Status |
+|---|---|---|---|---|
+| KubeJS (+ Rhino, Better Advanced Tooltips) | mr `kubejs` | both | Scripts in `kubejs/`: coin pricing, villager rules, engineer. Web server disabled in `kubejs/config/web_server.json`. Rule: no script may hook events that fire during world generation (caused a deadlock). | fixed |
+| MoreJS | mr `morejs` | both | `updateOffer`: every merchant offer is converted to Numismatics coins with regional prices | fixed |
+| Bountiful (+ Kambrik), beta | mr `bountiful`, `kambrik` | both | Bounty boards in every CTOV village; Create objectives; coin filler rewards (`config/bountiful/bountiful.json`) | fixed |
+| Guard Villagers | mr `guard-villagers` | both | Village guards; player conversion of villagers disabled (no breeding = villagers are irreplaceable) | fixed |
+| Wares, Guard Villagers (kev's fork) | – | – | Spec candidates | dropped: Wares has no 1.21.1 build; kev's fork is Fabric-only |

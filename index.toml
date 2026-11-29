@@ -13,6 +13,10 @@ file = "config/friendsandfoes.json"
 hash = "22c853a3f350aab8f915bcf3cfd5e8723b28afc1b7220f8ac889a7eda8795d3c"
 
 [[files]]
+file = "config/guardvillagers-common.toml"
+hash = "13891eceb70a76cf3e10c86bacad0d8232a04c4b1db6c090dd782f8522835a1f"
+
+[[files]]
 file = "config/iris.properties"
 hash = "9ca6d9dbf151825728377b87a41e25f2c5e7f9438163e5096a450f84ecee7f52"
 
@@ -383,6 +387,11 @@ metafile = true
 [[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
+metafile = true
+
+[[files]]
+file = "mods/guard-villagers.pw.toml"
+hash = "6b235aa1d0c43ab4fa7eacca3eb3c62530fa6ae1b44bc56aecc25c636a8ffc5b"
 metafile = true
 
 [[files]]

@@ -73,3 +73,4 @@ modpack be bountiful:bountyboard 5000 5000 120 => present
 forceload add 8920 8920 9080 9080 => to be force loaded @300
 place structure ctov:small/village_taiga 9000 0 9000 => Generated structure @300
 modpack be bountiful:bountyboard 9000 9000 120 => present
+@file config/guardvillagers-common.toml => "Profession Whitelist for guard conversion" = []
