@@ -5,6 +5,10 @@ file = "config/DistantHorizons.toml"
 hash = "b951070a7388faf44247825b5c13a19404056b41435db86e0b556b8424530bd4"
 
 [[files]]
+file = "config/bountiful/bountiful.json"
+hash = "3a9b5b3a9c03b42ef1325d5253e06089542a08de35c6144e48bb539f0d5f3be2"
+
+[[files]]
 file = "config/friendsandfoes.json"
 hash = "22c853a3f350aab8f915bcf3cfd5e8723b28afc1b7220f8ac889a7eda8795d3c"
 
@@ -45,12 +49,28 @@ file = "kubejs/config/web_server.json"
 hash = "bafa949b91f6db0d3cf3c4ed986f61bbc9d682bfb949926971396c07b47a8cd2"
 
 [[files]]
+file = "kubejs/data/modpack/bounty_pools/modpack/_all_objs.json"
+hash = "fb2e4332a912647b3bd5d112e3a064373805f78511002f067745058dfc0eade7"
+
+[[files]]
+file = "kubejs/data/modpack/bounty_pools/modpack/modpack_coins.json"
+hash = "c43ccc544a2797923f29409f9bdd09cbd25544070ccc8fc9b6048ac23855569e"
+
+[[files]]
+file = "kubejs/data/modpack/lithostitched/worldgen_modifier/bounty_board_villages.json"
+hash = "ef043eda8dbfdec778c7486753ff9cdf5a8950b88f9de3e3fdb3c95e253bef30"
+
+[[files]]
+file = "kubejs/data/modpack/tags/worldgen/structure/large_villages.json"
+hash = "a9ed32537d76b3a4a8ed5ccf75fc49e05e2745d5abd4d2e46b4300b5a91672b4"
+
+[[files]]
 file = "kubejs/data/neoforge/data_maps/worldgen/biome/villager_types.json"
 hash = "9284f0071290736909889e1f2eebebbe27fca5bc0bba152ee9499e2fdb73c26a"
 
 [[files]]
 file = "kubejs/server_scripts/dev_commands.js"
-hash = "533d88ac732f4556ed68e8adbf6ca4a5305e25874776d7467de05847f1cde013"
+hash = "e12b57e65693400239d43a59f2de3ceccbe0a627db826e429c16b0984f88e1a1"
 
 [[files]]
 file = "kubejs/server_scripts/economy/offers.js"
@@ -58,15 +78,15 @@ hash = "670b896dac7e00f2af57c9205b3b1ab90fa43ca4d3400700b510b374b9ec9e80"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/breeding.js"
-hash = "0b56150a5ce3a4216f92baa1c2e23fe278c153a351583b8a04c1852c955aed40"
+hash = "895f920fcf57e9b1bab3f9d2861f1a3da651e43497e530ecb2d3e189a407ad97"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/engineer_anchor.js"
-hash = "3a677937059245b4d39e95eee76da1cd204a552486e10facafc65d7e528e830f"
+hash = "e9c23b28baefe6c2f354427c6547a0785b1ed4ac3d37f9fec2ddef96e75da25e"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/engineer_placement.js"
-hash = "ba41d5d8333d484008f12f19d8b18a4e9cc8619a5a8ab948b041741749d895e6"
+hash = "ee97b90e4ea1e76243c442a8d04f6ae42a82f734ea6b83a45fb740c660626ee7"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/engineer_trades.js"
@@ -108,6 +128,11 @@ metafile = true
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
+metafile = true
+
+[[files]]
+file = "mods/bountiful.pw.toml"
+hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
 metafile = true
 
 [[files]]
@@ -383,6 +408,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "d3f5e9421487ae962c3080da9d0023600f4fcfc0dfeb7279087cb2208a5f5579"
+metafile = true
+
+[[files]]
+file = "mods/kambrik.pw.toml"
+hash = "8a5e76693f22343bb2306011ad8018337971256a6f3b25cb03680b1d7d7470c1"
 metafile = true
 
 [[files]]

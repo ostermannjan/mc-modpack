@@ -103,3 +103,5 @@ aeronautics
 kubejs
 rhino
 morejs
+bountiful
+kambrik

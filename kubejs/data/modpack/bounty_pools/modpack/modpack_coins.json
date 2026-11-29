@@ -1,0 +1,11 @@
+{
+  "currency": true,
+  "content": {
+    "coin_spur": { "type": "minecraft:item", "content": "numismatics:spur", "unitWorth": 125.0, "amount": { "min": 1, "max": 64 } },
+    "coin_bevel": { "type": "minecraft:item", "content": "numismatics:bevel", "unitWorth": 1000.0, "amount": { "min": 1, "max": 64 } },
+    "coin_sprocket": { "type": "minecraft:item", "content": "numismatics:sprocket", "unitWorth": 2000.0, "amount": { "min": 1, "max": 64 } },
+    "coin_cog": { "type": "minecraft:item", "content": "numismatics:cog", "unitWorth": 8000.0, "amount": { "min": 1, "max": 64 } },
+    "coin_crown": { "type": "minecraft:item", "content": "numismatics:crown", "unitWorth": 64000.0, "amount": { "min": 1, "max": 64 } },
+    "coin_sun": { "type": "minecraft:item", "content": "numismatics:sun", "unitWorth": 512000.0, "amount": { "min": 1, "max": 64 } }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "content": {
+    "create_cogwheel": { "type": "minecraft:item", "content": "create:cogwheel", "unitWorth": 150, "amount": { "min": 8, "max": 32 } },
+    "create_large_cogwheel": { "type": "minecraft:item", "content": "create:large_cogwheel", "unitWorth": 300, "amount": { "min": 4, "max": 16 } },
+    "create_shaft": { "type": "minecraft:item", "content": "create:shaft", "unitWorth": 60, "amount": { "min": 16, "max": 64 } },
+    "create_andesite_casing": { "type": "minecraft:item", "content": "create:andesite_casing", "unitWorth": 400, "amount": { "min": 4, "max": 16 } },
+    "create_brass_casing": { "type": "minecraft:item", "content": "create:brass_casing", "unitWorth": 1200, "amount": { "min": 2, "max": 8 } },
+    "create_electron_tube": { "type": "minecraft:item", "content": "create:electron_tube", "unitWorth": 1500, "amount": { "min": 2, "max": 8 } },
+    "create_precision_mechanism": { "type": "minecraft:item", "content": "create:precision_mechanism", "unitWorth": 6000, "amount": { "min": 1, "max": 4 } },
+    "create_mechanical_press": { "type": "minecraft:item", "content": "create:mechanical_press", "unitWorth": 3000, "amount": { "min": 1, "max": 2 } }
+  }
+}
