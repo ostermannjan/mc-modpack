@@ -6,7 +6,7 @@ hash = "b951070a7388faf44247825b5c13a19404056b41435db86e0b556b8424530bd4"
 
 [[files]]
 file = "config/bountiful/bountiful.json"
-hash = "3a9b5b3a9c03b42ef1325d5253e06089542a08de35c6144e48bb539f0d5f3be2"
+hash = "1f267aacdd168bb035f6f8abea739e2a1de557dacc0a32f4dc4051cff478aedd"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -78,7 +78,11 @@ hash = "5d221cbc9012aa19a880cb39a4e508b8077d4bb6c92a6b38752ccc8f1be05845"
 
 [[files]]
 file = "kubejs/data/modpack/bounty_pools/modpack/_all_objs.json"
-hash = "fb2e4332a912647b3bd5d112e3a064373805f78511002f067745058dfc0eade7"
+hash = "69fb4a86a6a4a385efaa1681c5cdba8062c0ace9a2ea9a705be14a05aa4f56b7"
+
+[[files]]
+file = "kubejs/data/modpack/bounty_pools/modpack/_all_rews.json"
+hash = "13e1cfcbc6c0ba4cf4ac614481ae31ab78aa0b2b100a983b76f28dedc5f30827"
 
 [[files]]
 file = "kubejs/data/modpack/bounty_pools/modpack/modpack_coins.json"
@@ -90,7 +94,7 @@ hash = "ef043eda8dbfdec778c7486753ff9cdf5a8950b88f9de3e3fdb3c95e253bef30"
 
 [[files]]
 file = "kubejs/data/modpack/tags/worldgen/structure/large_villages.json"
-hash = "a9ed32537d76b3a4a8ed5ccf75fc49e05e2745d5abd4d2e46b4300b5a91672b4"
+hash = "205c72a53f2a09560c3e9e4a838ab4ca4a6797b5c68e3e688e77186d0125a018"
 
 [[files]]
 file = "kubejs/data/neoforge/data_maps/worldgen/biome/villager_types.json"
@@ -98,23 +102,27 @@ hash = "9284f0071290736909889e1f2eebebbe27fca5bc0bba152ee9499e2fdb73c26a"
 
 [[files]]
 file = "kubejs/server_scripts/dev_commands.js"
-hash = "e12b57e65693400239d43a59f2de3ceccbe0a627db826e429c16b0984f88e1a1"
+hash = "ae882e10d64eed51be3d06e99e02bec4a337f2670e727b13904eb52c0ed9714c"
+
+[[files]]
+file = "kubejs/server_scripts/economy/bounties.js"
+hash = "de4c63b8516268a2ce4d0f86725d5af52a657b0f1eba982303a04d595b4165d5"
 
 [[files]]
 file = "kubejs/server_scripts/economy/offers.js"
-hash = "670b896dac7e00f2af57c9205b3b1ab90fa43ca4d3400700b510b374b9ec9e80"
+hash = "e5b0e0df4477c8b51d1de373ee2f34e12238ac3f80018000b8793a0ff4b9a401"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/breeding.js"
-hash = "895f920fcf57e9b1bab3f9d2861f1a3da651e43497e530ecb2d3e189a407ad97"
+hash = "954a73bd4ca61b2e6dd5d01b3c26ec94ba18840b0e694d7e635748ba16932846"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/engineer_anchor.js"
-hash = "e9c23b28baefe6c2f354427c6547a0785b1ed4ac3d37f9fec2ddef96e75da25e"
+hash = "02e1642bbf0014cc96c28214220a49b779757ddb0c5567ae4148786b9e99e208"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/engineer_placement.js"
-hash = "ee97b90e4ea1e76243c442a8d04f6ae42a82f734ea6b83a45fb740c660626ee7"
+hash = "a14b92e5e17c18f23722366b8e2411e39f0c3fa71bd7d41938cabc244cd5cf17"
 
 [[files]]
 file = "kubejs/server_scripts/villagers/engineer_trades.js"
@@ -126,11 +134,11 @@ hash = "49270402af892882bbf78f4f644d10217be7337cbebf26c14eaef8b44430c946"
 
 [[files]]
 file = "kubejs/startup_scripts/engineer.js"
-hash = "7371a4882a618721bf7788c91de4a214166ba3bf42fc939128a2efa2012e8c52"
+hash = "9af61e0c06181b5f58380c0bbd9171626dc3aa68ecede043778da9fd37a7caa9"
 
 [[files]]
 file = "kubejs/startup_scripts/modpack_lib.js"
-hash = "ce2b29b5753105927235d59722dc5ae46ce1bb727bfc928751af555097a39194"
+hash = "cb2f201d94cc3dc76d5de1e642386cd9631626a1236cacafd2258b6a1e9cd079"
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"

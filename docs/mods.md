@@ -119,9 +119,9 @@ Known harmless log noise: optional-compat loot tables/recipes for absent mods (C
 
 | Mod | Source | Side | Why | Status |
 |---|---|---|---|---|
-| KubeJS (+ Rhino, Better Advanced Tooltips) | mr `kubejs` | both | Scripts in `kubejs/`: coin pricing, villager rules, engineer. Web server disabled in `kubejs/config/web_server.json`. Rule: no script may hook events that fire during world generation (caused a deadlock). | fixed |
-| MoreJS | mr `morejs` | both | `updateOffer`: every merchant offer is converted to Numismatics coins with regional prices | fixed |
-| Bountiful (+ Kambrik), beta | mr `bountiful`, `kambrik` | both | Bounty boards in every CTOV village; Create objectives; coin filler rewards (`config/bountiful/bountiful.json`) | fixed |
+| KubeJS (+ Rhino, Better Advanced Tooltips) | mr `kubejs` | both | Scripts in `kubejs/`: coin pricing, villager rules, engineer. Web server disabled in `kubejs/config/web_server.json`. Rule: no script may hook events that fire during world generation (caused a deadlock); `tests/scan_structure_merchants.py` guards the one remaining path (structure merchants without preset offers). | fixed |
+| MoreJS | mr `morejs` | both | Every merchant offer is converted to Numismatics coins with regional prices (`updateOffer`, on entity join for stored offers, before trading) | fixed |
+| Bountiful (+ Kambrik), beta | mr `bountiful`, `kambrik` | both | Bounty boards in every CTOV village (not craftable, not breakable); Create objectives; coin rewards, emerald entries replaced (`config/bountiful/bountiful.json`) | fixed |
 | Guard Villagers | mr `guard-villagers` | both | Village guards; player conversion of villagers disabled (no breeding = villagers are irreplaceable) | fixed |
 | Wares, Guard Villagers (kev's fork) | – | – | Spec candidates | dropped: Wares has no 1.21.1 build; kev's fork is Fabric-only |
 

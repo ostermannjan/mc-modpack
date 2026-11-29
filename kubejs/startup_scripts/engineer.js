@@ -6,6 +6,8 @@ StartupEvents.registry('block', event => {
     .unbreakable()
     .noDrops()
     .tagBlock('create:non_movable')
+    .tagBlock('minecraft:wither_immune')
+    .tagBlock('minecraft:dragon_immune')
 })
 
 StartupEvents.registry('point_of_interest_type', event => {

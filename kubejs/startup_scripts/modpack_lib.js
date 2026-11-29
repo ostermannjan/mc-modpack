@@ -31,22 +31,24 @@ function coinsFor(spurs) {
 }
 
 // Regional markets by villager type. wants: villager buys these and pays x1.5.
-// cheap: villager sells these at x0.75. ponytail: flat multipliers, tune in playtesting.
+// cheap: villager sells these at x0.75. Entries target goods vanilla villagers actually trade
+// (prices only change on existing offers). ponytail: flat multipliers, tune in playtesting.
 const PROFILES = {
-  'minecraft:desert': { wants: ['minecraft:ice', 'minecraft:packed_ice', '#c:foods'],
-    cheap: ['minecraft:sand', 'minecraft:sandstone', 'minecraft:glass', 'minecraft:cactus', '#minecraft:terracotta'] },
-  'minecraft:snow': { wants: ['#c:foods', 'minecraft:coal', 'minecraft:charcoal', '#minecraft:wool'],
-    cheap: ['minecraft:ice', 'minecraft:packed_ice', 'minecraft:spruce_log', 'minecraft:leather', '#minecraft:fishes'] },
-  'minecraft:jungle': { wants: ['minecraft:iron_ingot', '#c:tools'],
-    cheap: ['minecraft:cocoa_beans', 'minecraft:bamboo', 'minecraft:jungle_log', 'minecraft:melon_slice'] },
-  'minecraft:taiga': { wants: ['#c:foods', 'minecraft:glass'],
-    cheap: ['minecraft:spruce_log', 'minecraft:sweet_berries', 'minecraft:coal', 'minecraft:raw_iron', 'minecraft:raw_copper'] },
-  'minecraft:swamp': { wants: ['#c:tools', 'minecraft:iron_ingot'],
-    cheap: ['minecraft:clay_ball', 'minecraft:slime_ball', 'minecraft:lily_pad', 'minecraft:mud'] },
-  'minecraft:savanna': { wants: ['minecraft:water_bucket', 'minecraft:glass', '#minecraft:logs'],
-    cheap: ['minecraft:acacia_log', 'minecraft:leather', 'minecraft:beef'] },
-  'minecraft:plains': { wants: ['minecraft:raw_iron', 'minecraft:raw_copper'],
-    cheap: ['minecraft:wheat', 'minecraft:bread'] }
+  'minecraft:desert': { wants: ['#c:crops', '#minecraft:fishes', 'minecraft:glass_bottle', 'minecraft:melon', 'minecraft:pumpkin'],
+    cheap: ['#minecraft:terracotta', '#c:glazed_terracottas', 'minecraft:bricks', 'minecraft:glass'] },
+  'minecraft:snow': { wants: ['minecraft:coal', '#minecraft:wool', '#c:foods'],
+    cheap: ['#minecraft:fishes', 'minecraft:campfire', 'minecraft:lantern', 'minecraft:leather_helmet', 'minecraft:leather_chestplate',
+      'minecraft:leather_leggings', 'minecraft:leather_boots'] },
+  'minecraft:jungle': { wants: ['minecraft:iron_ingot', 'minecraft:coal', 'minecraft:string'],
+    cheap: ['minecraft:cookie', 'minecraft:apple', 'minecraft:arrow', 'minecraft:glistering_melon_slice'] },
+  'minecraft:taiga': { wants: ['#c:foods', 'minecraft:glass_pane', 'minecraft:paper'],
+    cheap: ['minecraft:campfire', 'minecraft:lantern', 'minecraft:bookshelf', 'minecraft:map'] },
+  'minecraft:swamp': { wants: ['minecraft:iron_ingot', 'minecraft:flint', 'minecraft:string', 'minecraft:rotten_flesh'],
+    cheap: ['minecraft:redstone', 'minecraft:lapis_lazuli', 'minecraft:glowstone', 'minecraft:experience_bottle'] },
+  'minecraft:savanna': { wants: ['minecraft:leather', 'minecraft:rabbit_hide', 'minecraft:beef', 'minecraft:mutton'],
+    cheap: ['minecraft:saddle', 'minecraft:leather_horse_armor'] },
+  'minecraft:plains': { wants: ['minecraft:diamond', 'minecraft:gold_ingot'],
+    cheap: ['minecraft:bread', 'minecraft:pumpkin_pie', 'minecraft:cake'] }
 }
 
 function matches(entry, itemId) {

@@ -57,8 +57,27 @@ function spawnEngineer(level, bench) {
   level.addFreshEntity(villager)
 }
 
+// Outcome per village, persisted with the world: furnished villages and villages without a
+// free spot are not scanned again on every player tick.
+function villageKey(start) {
+  let c = start.getChunkPos()
+  return `${c.x},${c.z}`
+}
+
 // Returns 'furnished', 'already', 'unloaded' or 'no-spot'.
 function furnishVillage(level, start) {
+  let done = level.server.persistentData.getCompound('modpack_furnished')
+  let key = villageKey(start)
+  if (done.contains(key)) return done.getString(key)
+  let result = placeEngineer(level, start)
+  if (result != 'unloaded') {
+    done.putString(key, result == 'furnished' ? 'already' : result)
+    level.server.persistentData.put('modpack_furnished', done)
+  }
+  return result
+}
+
+function placeEngineer(level, start) {
   let square = start.getPieces().get(0).getBoundingBox() // the start piece is the town center
   let center = square.getCenter()
   if (!level.isLoaded(center)) return 'unloaded'

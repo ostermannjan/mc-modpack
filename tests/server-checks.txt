@@ -16,10 +16,10 @@ locate structure nova_structures:tavern_oak => The nearest
 modpack ping => pong
 @file kubejs/config/web_server.json => "enabled": false
 modpack price minecraft:plains minecraft:wheat buy 1 => price: 1 numismatics:bevel
-modpack price minecraft:desert minecraft:bread buy 1 => price: 12 numismatics:spur
-modpack price minecraft:desert minecraft:sand sell 1 => price: 6 numismatics:spur
+modpack price minecraft:desert minecraft:wheat buy 1 => price: 12 numismatics:spur
+modpack price minecraft:desert minecraft:glass sell 1 => price: 6 numismatics:spur
 modpack price minecraft:plains minecraft:stone buy 64 => price: 1 numismatics:crown
-modpack price minecraft:desert minecraft:bread buy 100 => price: 19 numismatics:cog
+modpack price minecraft:desert minecraft:wheat buy 100 => price: 19 numismatics:cog
 modpack price minecraft:plains minecraft:stone sell 0 => price: 1 numismatics:spur
 forceload add -32 -32 32 32 => to be force loaded
 summon minecraft:villager 0 300 0 {NoAI:1b,Tags:["t_farmer"],VillagerData:{profession:"minecraft:farmer",level:1,type:"minecraft:plains"}} => Summoned
@@ -29,7 +29,7 @@ modpack offers @e[tag=t_wanderer,limit=1] => all-coins
 summon supplementaries:red_merchant 8 300 0 {NoAI:1b,Tags:["t_red"]} => Summoned
 modpack offers @e[tag=t_red,limit=1] => all-coins
 summon minecraft:villager 12 300 0 {NoAI:1b,Tags:["t_control"],VillagerData:{profession:"minecraft:farmer",level:1,type:"minecraft:plains"},Offers:{Recipes:[{buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:bread",count:1},maxUses:12}]}} => Summoned
-modpack offers @e[tag=t_control,limit=1] => has-non-coin
+modpack offers @e[tag=t_control,limit=1] => all-coins
 modpack vtype minecraft:desert => vtype: minecraft:desert
 modpack vtype terralith:ancient_sands => vtype: minecraft:desert
 modpack vtype terralith:frozen_cliffs => vtype: minecraft:snow
@@ -80,3 +80,10 @@ modpack be bountiful:bountyboard 9000 9000 120 => present
 @file kubejs/data/bettercaravans/caravan_trades/default.json => numismatics:spur
 summon visitingvillagers:wandering_visitor 20 300 8 {NoAI:1b,Tags:["t_visitor"]} => Summoned
 modpack offers @e[tag=t_visitor,limit=1] => all-coins
+summon minecraft:villager 24 300 0 {NoAI:1b,Tags:["t_desert"],VillagerData:{profession:"minecraft:farmer",level:1,type:"minecraft:desert"},Offers:{Recipes:[{buy:{id:"minecraft:wheat",count:20},sell:{id:"minecraft:emerald",count:1},maxUses:16}]}} => Summoned
+modpack offerlist @e[tag=t_desert,limit=1] => minecraft:wheat x20 -> 12 numismatics:spur
+summon minecraft:villager 28 300 0 {NoAI:1b,Age:-24000,Tags:["t_baby"]} => Summoned
+execute if entity @e[tag=t_baby] => Test passed
+modpack recipe bountiful:bountyboard => recipe: absent
+modpack recipe bountiful:decree => recipe: absent
+@file config/bountiful/bountiful.json => "canBreak": false

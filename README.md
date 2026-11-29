@@ -24,7 +24,12 @@ Prerequisites: Java 21, [packwiz](https://packwiz.infra.link/) (`go install gith
 ```powershell
 powershell -File tests/modpack-lib.Tests.ps1     # helper self-check
 powershell -File scripts/smoke-server.ps1        # server: install, boot fresh world (-Xmx12G), run checks
+python -I tests/scan_structure_merchants.py      # after a smoke run: no structure merchant without preset offers
 ```
+
+`smoke-server.ps1 -ChecksFile <file>` runs a custom check list (handy while iterating).
+KubeJS rule: never hook events that fire during world generation (structure placement,
+FinalizeSpawnEvent, EntityMountEvent); KubeJS calls from worldgen threads deadlocked the server.
 
 The server smoke test reads `tests/expected-mods.txt`, `tests/forbidden-mods.txt`, `tests/client-only-mods.txt`
 and `tests/server-checks.txt` (`<console command> => <expected text>` or `@file <path> => <expected text>`).

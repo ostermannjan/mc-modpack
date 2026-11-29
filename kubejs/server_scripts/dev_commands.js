@@ -95,6 +95,28 @@ ServerEvents.commandRegistry(event => {
                   return say(ctx, `be error: ${e}`)
                 }
               }))))))
+    // modpack offerlist <merchant>: every offer as "<cost> x<n> -> <count> <result>"
+    .then(Commands.literal('offerlist')
+      .then(Commands.argument('target', Arguments.ENTITY.create(event))
+        .executes(ctx => {
+          try {
+            let offers = Arguments.ENTITY.getResult(ctx, 'target').getOffers(), parts = [], i, o
+            for (i = 0; i < offers.size(); i++) {
+              o = offers.get(i)
+              parts.push(`${o.getCostA().id} x${o.getCostA().count} -> ${o.getResult().count} ${o.getResult().id}`)
+            }
+            return say(ctx, `offerlist: ${parts.join(' | ')}`)
+          } catch (e) {
+            return say(ctx, `offerlist error: ${e}`)
+          }
+        })))
+    // modpack recipe <id>: whether a recipe with that id is loaded
+    .then(Commands.literal('recipe')
+      .then(Commands.argument('id', Arguments.RESOURCE_LOCATION.create(event))
+        .executes(ctx => {
+          let present = ctx.source.server.getRecipeManager().byKey(Arguments.RESOURCE_LOCATION.getResult(ctx, 'id')).isPresent()
+          return say(ctx, `recipe: ${present ? 'present' : 'absent'}`)
+        })))
     // modpack offers <merchant>: generates the offers and reports whether all are coin-priced
     .then(Commands.literal('offers')
       .then(Commands.argument('target', Arguments.ENTITY.create(event))
