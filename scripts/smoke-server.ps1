@@ -135,8 +135,11 @@ try {
             if ($m.Success) { $wait = [int]$m.Groups[1].Value; $expected = $expected.Substring(0, $m.Index).Trim() }
             if ($target.StartsWith('@file ')) {
                 $path = Join-Path $serverDir $target.Substring(6).Trim()
-                $ok = (Test-Path $path) -and ((Get-Content $path -Raw).Contains($expected))
-                Report $ok "$target contains '$expected'"
+                # `=> !text` asserts the file does NOT contain text.
+                $negate = $expected.StartsWith('!')
+                $text = if ($negate) { $expected.Substring(1) } else { $expected }
+                $ok = (Test-Path $path) -and ((Get-Content $path -Raw).Contains($text) -ne $negate)
+                Report $ok "$target $(if ($negate) { 'lacks' } else { 'contains' }) '$text'"
             } else {
                 $from = $lines.Count
                 $stdin.WriteLine($target)

@@ -1,4 +1,4 @@
-# <console command> => <expected substring>   or   @file <path relative to .run/server> => <expected substring>
+# <console command> => <expected substring>   or   @file <path relative to .run/server> => <expected substring>   (`=> !text`: file must NOT contain text)
 locate structure #minecraft:village => The nearest
 locate structure betterdungeons:skeleton_dungeon => The nearest
 locate structure #bettermineshafts:better_mineshafts => The nearest
@@ -131,3 +131,7 @@ modpack loot betterjungletemples:archaeology/emerald 50 kubejs:rail_seal => abse
 @file server.properties => allow-flight=true
 pregen => Pregen DO THE THING
 pregen start gen radius smoke SQUARE 0 0 2 => Starting Task [smoke] @120
+@file config/Veinminer/settings.json => "minEnchantLevel": 1
+@file config/Veinminer/settings.json => "metrics": false
+@file config/Veinminer/groups.json => "#c:ores"
+@file config/Veinminer/groups.json => !logs

@@ -6,6 +6,18 @@ hash = "b951070a7388faf44247825b5c13a19404056b41435db86e0b556b8424530bd4"
 preserve = true
 
 [[files]]
+file = "config/Veinminer/enchantmentSettings.json"
+hash = "6a90100625cdc39d3fd373057f68561f4f65532e7c45eda8c5546179b4f54699"
+
+[[files]]
+file = "config/Veinminer/groups.json"
+hash = "7d747bf72a1d968e36047d83bc48f8cb67332c23fb08c05af38837ca8a43e66c"
+
+[[files]]
+file = "config/Veinminer/settings.json"
+hash = "18eeb585b0a14ab6a1903af2610a50127002d98df5ac466a60219ccf33e6be7e"
+
+[[files]]
 file = "config/bountiful/bountiful.json"
 hash = "1f267aacdd168bb035f6f8abea739e2a1de557dacc0a32f4dc4051cff478aedd"
 
