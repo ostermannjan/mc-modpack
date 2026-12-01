@@ -261,6 +261,11 @@ hash = "e68559f0164e1ce73b51a916577489b63bc2801ea6ee73594ea9a8eb370f22ea"
 metafile = true
 
 [[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "3c48ad3a52e2ceae4d7e7b09f90b632e233fa78d4280e263b81a36bed555bfb5"
+metafile = true
+
+[[files]]
 file = "mods/bosses-of-mass-destruction-forge.pw.toml"
 hash = "74143850a12b0f9daf3ef2c503e61141319f3715a48a2fde53bc31b3c9719788"
 metafile = true
@@ -501,6 +506,11 @@ hash = "9679a6419ea54ea96da77b92f0a44c51980e5dbe49c1322e885fc996d6c96c01"
 metafile = true
 
 [[files]]
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "889b8b58391e2e6652dd4e8f2c24b3119026a02a30bb3b9de264890f747581cf"
+metafile = true
+
+[[files]]
 file = "mods/enders-delight.pw.toml"
 hash = "bfacd9df75ed4c19ba58ed123f6a9dab58ab6e4b66d412c019db1d7e3bf73e78"
 metafile = true
@@ -631,6 +641,11 @@ hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
+file = "mods/kotlin-lang-forge.pw.toml"
+hash = "b7b3859d4fa0ada6ffe66bb64a880b903c85a89240de78b38583eb8b1268010c"
+metafile = true
+
+[[files]]
 file = "mods/kubejs.pw.toml"
 hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
@@ -716,6 +731,11 @@ hash = "299ed58980f5c02afbaabcc52d5e573e8b8ab0c2c30fd688d6d7e86e7ac6bf6d"
 metafile = true
 
 [[files]]
+file = "mods/prickle.pw.toml"
+hash = "4c3ae8d66598407880f171303e0790d2c30c0cd10804022ea0407059cfd95992"
+metafile = true
+
+[[files]]
 file = "mods/random-village-names.pw.toml"
 hash = "eea511e2f0dad9f7311b992aa1ade963e53d617700145444acdda6c2350770ed"
 metafile = true
@@ -753,6 +773,31 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks-create-integration.pw.toml"
+hash = "62763719713397981d04896274e48579e8d425d23bf2f1999184072aea53e193"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "8062a4b543571ca0ea341ca25b8e65da3ee447a125316ba8398e9539d41f578e"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "c3f830995508e4d3c6603c8a2eebe65c1578f5fa8b70856f7b6f436a8b68bb3a"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage-create-integration.pw.toml"
+hash = "0b7ff223c529e66cac356205e6b389e0abe81c8da19ac7ebca0959b8fa3c389a"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "9c6bae172957853bb0dbb94e45ddb1012f1571fe03581bce91bbdf6631414c19"
 metafile = true
 
 [[files]]
@@ -806,8 +851,23 @@ hash = "a9afe82b3d1b4975dd9f8b3272898450aeb29365678b3779059977301f88c101"
 metafile = true
 
 [[files]]
+file = "mods/tree-harvester.pw.toml"
+hash = "97a8c5685f86d95c5c67ff282757f00dfd5654ebf0d1d5fb44bbee791114abd7"
+metafile = true
+
+[[files]]
 file = "mods/twigs.pw.toml"
 hash = "98ef5714a273c9153fbfaca195806d36f568556819dde7b90ec6561646bede98"
+metafile = true
+
+[[files]]
+file = "mods/veinminer-enchantment.pw.toml"
+hash = "6ca06193e88ea8386d62847cd3af2a277f96d00c0cd794cc2fd94798b2791b57"
+metafile = true
+
+[[files]]
+file = "mods/veinminer.pw.toml"
+hash = "9fb268229d67cf4617f376ed5d0a516a7a97682736de8eb917d29d96080cdd93"
 metafile = true
 
 [[files]]

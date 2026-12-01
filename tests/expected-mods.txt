@@ -124,3 +124,12 @@ ftbxmodcompat
 cerbons_api
 cloth_config
 chunkpregen
+sophisticatedcore
+sophisticatedstorage
+sophisticatedstoragecreateintegration
+sophisticatedbackpacks
+sophisticatedbackpackscreateintegration
+treeharvester
+veinminer
+veinminer_enchantment
+klf

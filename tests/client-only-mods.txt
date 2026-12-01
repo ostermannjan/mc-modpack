@@ -16,3 +16,6 @@ defaultoptions
 areas
 fzzy_config
 balm
+enchdesc
+bookshelf
+prickle

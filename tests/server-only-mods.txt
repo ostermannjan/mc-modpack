@@ -1,2 +1,3 @@
 # Server-only mods: must never be installed on clients (Track Map binds an HTTP port and crashes singleplayer on conflict)
 createtrackmap
+treeharvester
