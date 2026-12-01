@@ -35,6 +35,7 @@ powershell -File tests/modpack-lib.Tests.ps1     # helper self-check
 powershell -File scripts/smoke-server.ps1        # server: install, boot fresh world (-Xmx12G), run checks
 python -I tests/scan_structure_merchants.py      # after a smoke run: no structure merchant without preset offers
 powershell -File tests/deploy-plan.Tests.ps1     # deploy plan self-check
+powershell -File tests/pack-index.Tests.ps1      # before every push: pack.toml/index.toml hashes match the files
 powershell -ExecutionPolicy Bypass -File scripts/build-server.ps1   # server file set (exports/server, exports/server.zip)
 powershell -ExecutionPolicy Bypass -File tests/deploy-ftp.Tests.ps1 # after build-server: deploy against a local FTP server (pip install pyftpdlib)
 ```

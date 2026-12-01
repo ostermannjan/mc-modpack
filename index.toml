@@ -7,7 +7,7 @@ preserve = true
 
 [[files]]
 file = "config/Veinminer/enchantmentSettings.json"
-hash = "6a90100625cdc39d3fd373057f68561f4f65532e7c45eda8c5546179b4f54699"
+hash = "4ea9546281be44f21e2aba03e54b568d6231bc3019b1e7cd8b46ba92b2ed7e8e"
 
 [[files]]
 file = "config/Veinminer/groups.json"
@@ -129,6 +129,14 @@ hash = "0e8388602d8a020cceeebd54b7d68a6b7dbb859edc39f38b60e4e2307b1eeb52"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/sky_compass.png"
 hash = "7f8004f9b13c4330a91ab672e393ace36247930707fc00cf1247687c07b96c8b"
+
+[[files]]
+file = "kubejs/assets/veinminer_enchantment/lang/de_de.json"
+hash = "a5dc7cc819902ae2451cffdd3ca200894211f6b25ca7b67a381e1f9d09970679"
+
+[[files]]
+file = "kubejs/assets/veinminer_enchantment/lang/en_us.json"
+hash = "bba43e39bfbf79e890605abab2a90e771b952da3d0ad38f1efd164e2a0262d8a"
 
 [[files]]
 file = "kubejs/config/web_server.json"

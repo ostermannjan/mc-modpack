@@ -6,7 +6,7 @@
     "maxCost": 65,
     "maxCostPerLevel": 0,
     "anvilCost": 7,
-    "supportedItems": "#minecraft:enchantable/mining",
+    "supportedItems": "#minecraft:pickaxes",
     "inEnchantingTable": true,
     "tradeable": true,
     "lootable": true,
