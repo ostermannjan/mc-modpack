@@ -37,6 +37,9 @@ All commands run in PowerShell in this repository unless they are marked as cons
    pregen start gen radius world SQUARE 0 0 188
    ```
    Progress: the task prints status lines; `pregen` alone shows the documentation link.
+   Center and radius are **chunk** coordinates (block ÷ 16): around block 3673 / 3494 with
+   5000 blocks radius is `pregen start gen radius burg SQUARE 229 218 313`. Measured on DatHost:
+   about 24 chunks/s and about 18 KB of disk per chunk (including Distant Horizons data).
    Distant Horizons builds its far-terrain data on its own as players explore.
 8. **Group setup** (console / chat):
    - Whitelist: `whitelist add <name>` for every player (the whitelist itself is already on).
