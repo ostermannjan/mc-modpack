@@ -124,6 +124,7 @@ ftbxmodcompat
 cerbons_api
 cloth_config
 chunkpregen
+# Quality of life
 sophisticatedcore
 sophisticatedstorage
 sophisticatedstoragecreateintegration

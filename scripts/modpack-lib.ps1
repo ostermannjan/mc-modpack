@@ -72,6 +72,14 @@ function New-Zip([string]$Dir, [string]$Zip) {
     } finally { $archive.Dispose() }
 }
 
+# `@file` check of the smoke test: the file contains Expected. A leading `!` negates it;
+# `\!` is a literal leading '!'. A missing file never passes.
+function Test-FileCheck([string]$Path, [string]$Expected) {
+    if (-not (Test-Path $Path)) { return $false }
+    $text = $Expected -replace '^(!|\\(?=!))', ''
+    (Get-Content $Path -Raw).Contains($text) -ne $Expected.StartsWith('!')
+}
+
 function Test-ModSet([string[]]$Installed, [string]$ExpectedFile, [string]$ForbiddenFile) {
     $failures = @()
     foreach ($id in Read-Lines $ExpectedFile) {

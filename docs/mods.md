@@ -158,8 +158,8 @@ Known harmless log noise: optional-compat loot tables/recipes for absent mods (C
 | Sophisticated Storage Create Integration | mr `sophisticated-storage-create-integration` | both | Sophisticated storage keeps working on contraptions and trains | approved |
 | Sophisticated Backpacks | mr `sophisticated-backpacks` | both | Backpacks with the same upgrade system | approved |
 | Sophisticated Backpacks Create Integration | mr `sophisticated-backpacks-create-integration` | both | Backpacks on contraptions | approved |
-| Tree Harvester (Collective already present) | mr `tree-harvester` | server | Whole tree with one axe chop, saplings replanted; owns tree felling (VeinMiner skips logs) | approved |
-| VeinMiner (+ KotlinLangForge) | mr `veinminer` | both | Vein mining for ores | approved |
+| Tree Harvester (Collective already present) | mr `tree-harvester` | server | Whole tree with one axe chop while sneaking, saplings replanted; owns tree felling (VeinMiner skips logs) | approved |
+| VeinMiner (+ KotlinLangForge) | mr `veinminer` | both | Vein mining for ores. On every start it downloads unused copies of itself to `config/Veinminer/update` (1.5 MB, never loaded); 2.14.1 has no setting for it | approved |
 | VeinMiner Enchantment | mr `veinminer-enchantment` | both | Vein mining only with the enchantment (table, librarians for coins, Create Enchantment Industry) | approved |
 | Enchantment Descriptions (+ Bookshelf, Prickle) | mr `enchantment-descriptions` | client | Tooltip text for every enchantment | approved |
 

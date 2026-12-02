@@ -62,6 +62,15 @@ modId = 'zap'
     $entries = ($zip.Entries | ForEach-Object { $_.FullName }) -join ','; $zip.Dispose()
     if ($entries -ne 'minecraft/a.txt') { throw "New-Zip entries were '$entries'" }
 
+    # Test-FileCheck: contains, `!` negates, `\!` is a literal leading '!'; a missing file never passes.
+    $checked = Join-Path $dir 'checked.txt'
+    Set-Content $checked '!important log' -Encoding ascii
+    foreach ($case in @(@('log', $true), @('ore', $false), @('!ore', $true), @('!log', $false),
+            @('\!important', $true), @('\!missing', $false), @('!!important', $false), @('!!missing', $true))) {
+        if ((Test-FileCheck $checked $case[0]) -ne $case[1]) { throw "Test-FileCheck '$($case[0])' should be $($case[1])" }
+    }
+    if (Test-FileCheck (Join-Path $dir 'absent.txt') '!log') { throw 'Test-FileCheck passed for a missing file' }
+
     Write-Host 'PASS: modpack-lib self-check'
 } finally {
     Remove-Item $dir -Recurse -Force

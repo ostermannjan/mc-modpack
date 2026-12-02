@@ -45,7 +45,8 @@ KubeJS rule: never hook events that fire during world generation (structure plac
 FinalizeSpawnEvent, EntityMountEvent); KubeJS calls from worldgen threads deadlocked the server.
 
 The server smoke test reads `tests/expected-mods.txt`, `tests/forbidden-mods.txt`, `tests/client-only-mods.txt`
-and `tests/server-checks.txt` (`<console command> => <expected text>` or `@file <path> => <expected text>`).
+and `tests/server-checks.txt` (`<console command> => <expected text>` or `@file <path> => <expected text>`;
+in `@file` checks a leading `!` means the file must not contain the text, `\!` is a literal `!`).
 
 Client join test (needs a Microsoft account signed in to Prism):
 
